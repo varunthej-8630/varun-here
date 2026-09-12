@@ -1,0 +1,27 @@
+---
+title: "Why I Started CUSTOS"
+publishedAt: "2025-06-15"
+summary: "Reflections on why modern surveillance is fundamentally reactive, and why bringing real-time AI to existing camera infrastructure matters."
+tags: "CUSTOS, Computer Vision, AI, Surveillance"
+---
+
+Security camera infrastructure is everywhere. We walk past dozens of lenses every day in campuses, parking structures, retail centers, and residential corridors.
+
+Yet, almost all of these systems are passive recording machines. When an incident occurs, security teams do not intervene in real time—they scrub through hours of recorded tape after the fact.
+
+### The Core Problem
+
+Human operators cannot watch 40 live feeds without missing critical details. Proprietary enterprise AI cameras require replacing entire fleets of hardware at exorbitant costs.
+
+```
+Passive CCTV:  [Camera] ---> [Storage / NVR] ---> (Manual Review Post-Incident)
+CUSTOS Flow:   [Camera] ---> [Edge AI Ingestion] ---> [Risk Scoring] ---> [Instant Alert]
+```
+
+### The Goal
+
+CUSTOS was started with a simple hypothesis: **software and edge intelligence should turn existing RTSP camera streams into proactive observers.**
+
+We don't need to replace every camera in the world with new hardware. We need to deploy edge intelligence that computes bounding box tracking, spatial dwell times, and behavioral risk scores in sub-second intervals.
+
+*Note: CUSTOS is under active R&D. More technical logs and benchmarks will be published as system milestones are achieved.*

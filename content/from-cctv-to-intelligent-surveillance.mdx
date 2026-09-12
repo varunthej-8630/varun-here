@@ -1,0 +1,21 @@
+---
+title: "From CCTV to Intelligent Surveillance"
+publishedAt: "2025-08-20"
+summary: "Technical breakdown of transitioning from static RTSP video streaming to multi-object tracking and spatial zone analysis."
+tags: "Computer Vision, YOLO, Tracking, Python"
+---
+
+Transforming a passive CCTV stream into an actionable intelligence system requires overcoming three distinct engineering challenges:
+
+### 1. Ingestion & Frame Dropping
+RTSP streams from legacy IP cameras frequently suffer from buffer lag and inconsistent packet timing. If your computer vision inference loop blocks the main thread, the stream desynchronizes.
+
+We resolved this by implementing asynchronous frame capture workers that decouple video decoding from neural network inference.
+
+### 2. Spatial Entity Tracking
+Object detection alone only tells you *what* is in a frame at timestamp $t$. It does not tell you if the person at $t+5$ has been standing beside a restricted perimeter for five minutes.
+
+By coupling YOLO bounding detections with Kalman filter trajectory prediction, we compute continuous trajectory vectors and loitering durations.
+
+### 3. False-Positive Filtering
+In outdoor or complex indoor environments, shadows, headlights, and moving foliage trigger naive motion detectors. Our dynamic risk engine evaluates spatial dwell time, velocity vectors, and polygon zone boundaries before triggering high-priority alerts.

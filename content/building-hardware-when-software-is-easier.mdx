@@ -1,0 +1,16 @@
+---
+title: "Building Hardware When Software Is Easier"
+publishedAt: "2025-10-10"
+summary: "Why starting with microcontrollers, circuit design, and FPGAs builds a stronger foundation for modern AI systems."
+tags: "Hardware, Embedded Systems, FPGA, Engineering"
+---
+
+It is much faster to deploy a web app than to design an embedded circuit board, debug sensor noise, or route high-speed signals.
+
+Yet, working directly with hardware forces a level of engineering discipline that pure software often obscures:
+
+1. **Memory & Compute are Real**: On an ESP32 or Spartan-6 FPGA, you cannot ignore cache lines, clock timing, or register constraints.
+2. **Noise is Physical**: An analog gas sensor or accelerometer does not give you pristine JSON objects—it gives you fluctuating voltages that demand debouncing and filtering.
+3. **The Physical World Matters**: Real impact happens at the intersection where code controls physical actuators, cameras, and machines.
+
+Starting with microcontrollers and embedded C gave me the grounding required to optimize AI vision models on resource-constrained edge hardware.

@@ -1,0 +1,124 @@
+import Image from "next/image";
+import Link from "next/link";
+import { FaGlobe, FaLinkedinIn } from "react-icons/fa6";
+import { TbMailFilled } from "react-icons/tb";
+import { ventures } from "app/lib/config";
+
+export function HomiesShowcase() {
+  const domains = [
+    {
+      title: "AI & Vision Workflows",
+      desc: "Custom inference pipelines, object detection models, and data tooling.",
+    },
+    {
+      title: "Embedded Hardware & IoT",
+      desc: "Microcontroller logic, sensor interfacing, and wireless telemetry prototypes.",
+    },
+    {
+      title: "Web Platforms",
+      desc: "Fast, modern web interfaces and dashboards to control and visualize systems.",
+    },
+    {
+      title: "Rapid Prototyping",
+      desc: "Bridging mechanical, electrical, and software components into working demos.",
+    },
+  ];
+
+  return (
+    <section id="homies" className="py-14 sm:py-20 border-b border-neutral-200/80 dark:border-neutral-800/80">
+      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <span className="font-mono text-xs uppercase tracking-widest text-neutral-500 dark:text-neutral-400">
+            04 / THE STUDIO
+          </span>
+          <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-neutral-950 dark:text-white mt-1">
+            HOMIES STUDIO
+          </h2>
+          <p className="font-mono text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 mt-1">
+            {ventures.homies.tagline}
+          </p>
+        </div>
+
+        <Link
+          href="/homies"
+          className="inline-flex items-center gap-2 px-3.5 py-2 rounded border border-neutral-300 dark:border-neutral-700 font-mono text-xs font-semibold text-neutral-900 dark:text-neutral-100 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors w-fit"
+        >
+          EXPLORE HOMIES STUDIO →
+        </Link>
+      </div>
+
+      <div className="p-6 sm:p-8 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-neutral-50/70 dark:bg-neutral-900/50 space-y-6">
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div className="flex items-start sm:items-center gap-4">
+            <div className="shrink-0 w-16 h-16 sm:w-20 sm:h-20 rounded-xl overflow-hidden border border-neutral-200 dark:border-neutral-800 bg-black flex items-center justify-center p-1.5 shadow-sm">
+              <Image
+                src="/homies-logo.png"
+                alt="Homies Studio Logo"
+                width={80}
+                height={80}
+                className="w-full h-full object-contain"
+              />
+            </div>
+            <div>
+              <p className="text-base text-neutral-700 dark:text-neutral-200 leading-relaxed max-w-xl">
+                {ventures.homies.description}
+              </p>
+            </div>
+          </div>
+
+          <div className="font-mono text-xs px-3 py-1.5 rounded border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 text-neutral-700 dark:text-neutral-300 whitespace-nowrap self-start md:self-auto">
+            Role: <span className="font-bold text-neutral-950 dark:text-white">Founder &amp; Technical Lead</span>
+          </div>
+        </div>
+
+        {/* Studio quick links bar */}
+        <div className="flex flex-wrap items-center gap-3 font-mono text-xs pt-2 border-t border-neutral-200/60 dark:border-neutral-800/60">
+          <a
+            href={ventures.homies.website}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 text-neutral-600 dark:text-neutral-400 hover:text-neutral-950 dark:hover:text-white transition-colors"
+          >
+            <FaGlobe className="w-3.5 h-3.5" />
+            <span>homiesstudio.com</span>
+          </a>
+          <span>·</span>
+          <a
+            href={ventures.homies.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 text-neutral-600 dark:text-neutral-400 hover:text-neutral-950 dark:hover:text-white transition-colors"
+          >
+            <FaLinkedinIn className="w-3.5 h-3.5" />
+            <span>LinkedIn</span>
+          </a>
+          <span>·</span>
+          <a
+            href={ventures.homies.email}
+            className="inline-flex items-center gap-1.5 text-neutral-600 dark:text-neutral-400 hover:text-neutral-950 dark:hover:text-white transition-colors"
+          >
+            <TbMailFilled className="w-3.5 h-3.5" />
+            <span>{ventures.homies.emailAddress}</span>
+          </a>
+        </div>
+
+        {/* 4 Capabilities Grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+          {domains.map((item) => (
+            <div
+              key={item.title}
+              className="p-4 rounded-lg border border-neutral-200/80 dark:border-neutral-800/80 bg-white dark:bg-neutral-950/60"
+            >
+              <h4 className="font-mono text-xs font-bold uppercase tracking-wider text-neutral-900 dark:text-neutral-100 mb-1">
+                {item.title}
+              </h4>
+              <p className="text-xs text-neutral-600 dark:text-neutral-400 leading-relaxed">
+                {item.desc}
+              </p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

@@ -1,0 +1,216 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
+import { FaLinkedinIn, FaGlobe } from "react-icons/fa6";
+import { TbMailFilled } from "react-icons/tb";
+import { ventures } from "app/lib/config";
+
+export const metadata: Metadata = {
+  title: "Homies Studio — Technology Studio for Prototyping & R&D",
+  description:
+    "Homies Studio is a founder-led technology studio founded by Parimi Varun Thej to help students and early teams turn technical ideas into working prototypes, embedded systems, AI tools, and web platforms.",
+};
+
+export default function HomiesPage() {
+  const capabilities = [
+    {
+      title: "AI & Vision Systems",
+      desc: "Custom inference pipelines, object detection models, spatial anomaly detection, and synthetic data tooling.",
+    },
+    {
+      title: "Embedded Hardware & IoT",
+      desc: "Microcontroller circuit design, sensor telemetry, wireless RF/GSM/Wi-Fi modules, and hardware firmware.",
+    },
+    {
+      title: "Modern Web Platforms",
+      desc: "Performant full-stack web applications, operator dashboards, and interactive interfaces built with Next.js & React.",
+    },
+    {
+      title: "Rapid Prototyping & MVPs",
+      desc: "Transforming napkin sketches and technical requirements into demonstrable, physical and digital working systems.",
+    },
+  ];
+
+  return (
+    <article className="py-6 space-y-14 sm:space-y-16">
+      {/* Top back navigation */}
+      <div>
+        <Link
+          href="/"
+          className="font-mono text-xs text-neutral-500 hover:text-neutral-950 dark:hover:text-white transition-colors flex items-center gap-1 w-fit"
+        >
+          <span>←</span> Back to Overview
+        </Link>
+      </div>
+
+      {/* Hero with Logo */}
+      <header className="space-y-6 border-b border-neutral-200/80 dark:border-neutral-800/80 pb-10">
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="font-mono text-xs px-2.5 py-1 rounded bg-neutral-900 text-white dark:bg-neutral-100 dark:text-neutral-900 font-bold">
+            FOUNDER-LED STUDIO
+          </span>
+          <span className="font-mono text-xs px-2.5 py-1 rounded bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200">
+            2025 – Present
+          </span>
+        </div>
+
+        <div className="flex flex-col sm:flex-row sm:items-center gap-6">
+          <div className="shrink-0 w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden border border-neutral-200 dark:border-neutral-800 bg-black flex items-center justify-center p-2 shadow-md">
+            <Image
+              src="/homies-logo.png"
+              alt="Homies Studio Logo"
+              width={96}
+              height={96}
+              priority
+              className="w-full h-full object-contain"
+            />
+          </div>
+          <div>
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-neutral-950 dark:text-white">
+              HOMIES STUDIO
+            </h1>
+            <p className="font-mono text-base text-neutral-600 dark:text-neutral-300 mt-1">
+              {ventures.homies.tagline}
+            </p>
+          </div>
+        </div>
+
+        <p className="text-base sm:text-lg text-neutral-700 dark:text-neutral-300 leading-relaxed max-w-3xl pt-1">
+          Homies Studio is the technology studio I founded to help students, builders, and early teams turn technical ideas into working projects, prototypes, and products.
+        </p>
+
+        {/* Studio quick contacts / links */}
+        <div className="pt-2 flex flex-wrap items-center gap-3 font-mono text-xs">
+          <a
+            href={ventures.homies.website}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-neutral-300 dark:border-neutral-700 text-neutral-800 dark:text-neutral-200 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
+          >
+            <FaGlobe className="w-3.5 h-3.5" />
+            <span>homiesstudio.com</span>
+          </a>
+          <a
+            href={ventures.homies.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-neutral-300 dark:border-neutral-700 text-neutral-800 dark:text-neutral-200 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
+          >
+            <FaLinkedinIn className="w-3.5 h-3.5" />
+            <span>LinkedIn</span>
+          </a>
+          <a
+            href={ventures.homies.email}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-neutral-300 dark:border-neutral-700 text-neutral-800 dark:text-neutral-200 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
+          >
+            <TbMailFilled className="w-3.5 h-3.5" />
+            <span>{ventures.homies.emailAddress}</span>
+          </a>
+        </div>
+
+        <div className="pt-2 font-mono text-xs text-neutral-600 dark:text-neutral-400">
+          Position: <span className="font-bold text-neutral-950 dark:text-white">Founder &amp; Technical Lead</span>
+        </div>
+      </header>
+
+      {/* Philosophy / Dual Identity */}
+      <section className="space-y-4">
+        <span className="font-mono text-xs uppercase tracking-widest text-neutral-500 dark:text-neutral-400">
+          01 / STUDIO PHILOSOPHY
+        </span>
+        <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-neutral-950 dark:text-white">
+          Why Homies Studio Exists
+        </h2>
+        <div className="p-6 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-neutral-50/40 dark:bg-neutral-900/30 space-y-4 text-sm sm:text-base text-neutral-700 dark:text-neutral-300 leading-relaxed">
+          <p>
+            Building products requires navigating multiple domains simultaneously: firmware, circuit design, computer vision, user interfaces, and cloud backends. Many students and early founders get stuck when their idea spans both physical hardware and modern software.
+          </p>
+          <p>
+            Homies Studio bridges that gap. It is a technical execution engine where we design, build, and debug working prototypes rapidly.
+          </p>
+
+          <div className="pt-3 border-t border-neutral-200 dark:border-neutral-800 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-mono">
+            <div className="p-3 rounded bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800">
+              <span className="font-bold text-neutral-900 dark:text-neutral-100 block mb-1">
+                CUSTOS
+              </span>
+              <span className="text-neutral-500">
+                My personal product &amp; startup journey in AI security intelligence.
+              </span>
+            </div>
+            <div className="p-3 rounded bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800">
+              <span className="font-bold text-neutral-900 dark:text-neutral-100 block mb-1">
+                HOMIES STUDIO
+              </span>
+              <span className="text-neutral-500">
+                Building technology and executing prototypes with other builders.
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Capabilities */}
+      <section className="space-y-6">
+        <div>
+          <span className="font-mono text-xs uppercase tracking-widest text-neutral-500 dark:text-neutral-400">
+            02 / CORE CAPABILITIES
+          </span>
+          <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-neutral-950 dark:text-white mt-1">
+            What We Build
+          </h2>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          {capabilities.map((cap) => (
+            <div
+              key={cap.title}
+              className="p-5 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 space-y-2"
+            >
+              <h3 className="font-mono text-xs font-bold uppercase tracking-wider text-neutral-950 dark:text-white">
+                {cap.title}
+              </h3>
+              <p className="text-xs sm:text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed">
+                {cap.desc}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* How We Collaborate */}
+      <section className="space-y-4">
+        <span className="font-mono text-xs uppercase tracking-widest text-neutral-500 dark:text-neutral-400">
+          03 / COLLABORATION
+        </span>
+        <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-neutral-950 dark:text-white">
+          Working Together
+        </h2>
+        <div className="p-6 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-neutral-50/60 dark:bg-neutral-900/40 space-y-3">
+          <p className="text-sm sm:text-base text-neutral-700 dark:text-neutral-300 leading-relaxed">
+            Whether you are a student team preparing an ambitious hardware project, a founder validating an MVP, or an organization requiring custom embedded R&amp;D, Homies Studio delivers focused technical execution.
+          </p>
+
+          <div className="pt-4 flex flex-wrap items-center gap-3">
+            <a
+              href={ventures.homies.email}
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-neutral-900 text-white dark:bg-neutral-100 dark:text-neutral-900 font-mono text-xs font-semibold hover:opacity-90 transition-opacity"
+            >
+              <TbMailFilled className="w-4 h-4" />
+              <span>DISCUSS A PROJECT →</span>
+            </a>
+            <a
+              href={ventures.homies.website}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded border border-neutral-300 dark:border-neutral-700 font-mono text-xs text-neutral-800 dark:text-neutral-200 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
+            >
+              <FaGlobe className="w-4 h-4" />
+              <span>HOMIESSTUDIO.COM</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </article>
+  );
+}

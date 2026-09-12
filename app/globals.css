@@ -5,12 +5,28 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 ::selection {
-  background-color: #47a3f3;
-  color: #fefefe;
+  background-color: #383838;
+  color: #f5f5f5;
+}
+
+.dark ::selection {
+  background-color: #27272a;
+  color: #fafafa;
 }
 
 /* Light theme colors */
 :root {
+  --bg-primary: #fafafa;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f4f4f5;
+  --border-subtle: #e4e4e7;
+  --border-strong: #d4d4d8;
+  --text-primary: #09090b;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+  --accent: #18181b;
+  --accent-light: #27272a;
+
   --sh-class: #2d5e9d;
   --sh-identifier: #354150;
   --sh-sign: #8996a3;
@@ -24,7 +40,18 @@
 
 /* Dark theme colors */
 .dark {
-  background-color: #111010;
+  background-color: #0c0c0e;
+  --bg-primary: #0c0c0e;
+  --bg-surface: #121215;
+  --bg-subtle: #18181c;
+  --border-subtle: #27272a;
+  --border-strong: #3f3f46;
+  --text-primary: #fafafa;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --accent: #f4f4f5;
+  --accent-light: #e4e4e7;
+
   --sh-class: #4c97f8;
   --sh-identifier: white;
   --sh-sign: #8996a3;
@@ -37,11 +64,22 @@
 }
 
 html {
-  min-width: 360px;
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
 
 .prose {
-  @apply text-[#000000] dark:text-[#FFFFFF];
+  @apply text-[#09090b] dark:text-[#fafafa];
 }
 
 .prose .anchor {
@@ -58,15 +96,15 @@ html {
 }
 
 .prose a {
-  @apply transition-all decoration-neutral-400 dark:decoration-neutral-600 underline-offset-2 decoration-[0.1em] font-normal text-[#000000] dark:text-[#FFFFFF];
+  @apply transition-all decoration-neutral-400 dark:decoration-neutral-600 underline-offset-2 decoration-[0.1em] font-normal text-[#09090b] dark:text-[#fafafa];
 }
 
 .prose a:hover {
-  @apply dark:decoration-neutral-400 decoration-neutral-600;
+  @apply dark:decoration-neutral-300 decoration-neutral-800;
 }
 
 .prose .anchor:after {
-  @apply text-neutral-300 dark:text-neutral-700;
+  @apply text-neutral-400 dark:text-neutral-600;
   content: "#";
 }
 
@@ -75,15 +113,15 @@ html {
 }
 
 .prose pre {
-  @apply bg-[#F7F7F7] dark:bg-[#181818] rounded-lg overflow-x-auto;
+  @apply bg-[#f4f4f5] dark:bg-[#121215] border border-neutral-200 dark:border-neutral-800 rounded-lg overflow-x-auto;
 }
 
 .prose code {
-  @apply px-1 py-0.5 rounded-lg;
+  @apply px-1.5 py-0.5 rounded text-[0.875em] bg-neutral-100 dark:bg-neutral-800/80 font-mono text-neutral-900 dark:text-neutral-100;
 }
 
 .prose pre code {
-  @apply p-0;
+  @apply p-0 bg-transparent dark:bg-transparent;
   border: initial;
   line-height: 1.5;
 }
@@ -93,24 +131,23 @@ html {
 }
 
 .prose img {
-  /* Don't apply styles to next/image */
-  @apply m-0;
+  @apply m-0 rounded-lg border border-neutral-200 dark:border-neutral-800;
 }
 
+.prose h1,
 .prose h2,
-h3,
-h4,
-h5,
-h6 {
-  @apply font-medium;
+.prose h3,
+.prose h4,
+.prose h5,
+.prose h6 {
+  @apply font-semibold tracking-tight text-neutral-900 dark:text-neutral-50;
 }
 
 .prose strong {
-  @apply font-medium;
+  @apply font-semibold text-neutral-900 dark:text-neutral-100;
 }
 
 .prose > :first-child {
-  /* Override removing top margin, causing layout shift */
   margin-top: 1.25em;
   margin-bottom: 1.25em;
 }
@@ -125,11 +162,10 @@ pre::-webkit-scrollbar {
 }
 
 pre {
-  -ms-overflow-style: none; /* IE and Edge */
-  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 
-/* Remove Safari input shadow on mobile */
 input[type="text"],
 input[type="email"] {
   -webkit-appearance: none;
@@ -155,4 +191,12 @@ table {
 
 .title {
   text-wrap: balance;
+}
+
+/* Subtle technical grid pattern for subtle highlights */
+.tech-grid {
+  background-size: 24px 24px;
+  background-image: 
+    linear-gradient(to right, rgba(120, 120, 120, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(120, 120, 120, 0.05) 1px, transparent 1px);
 }

@@ -7,15 +7,15 @@ const BaseUrl = metaData.baseUrl.endsWith("/")
   : `${metaData.baseUrl}/`;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  let blogs = getBlogPosts().map((post) => ({
-    url: `${BaseUrl}blog/${post.slug}`,
+  let notes = getBlogPosts().map((post) => ({
+    url: `${BaseUrl}notes/${post.slug}`,
     lastModified: post.metadata.publishedAt,
   }));
 
-  let routes = ["", "blog", "projects", "photos"].map((route) => ({
-    url: `${BaseUrl}${route}`,
+  let routes = ["", "custos", "homies", "projects", "notes"].map((route) => ({
+    url: route ? `${BaseUrl}${route}` : BaseUrl.replace(/\/$/, ""),
     lastModified: new Date().toISOString().split("T")[0],
   }));
 
-  return [...routes, ...blogs];
+  return [...routes, ...notes];
 }

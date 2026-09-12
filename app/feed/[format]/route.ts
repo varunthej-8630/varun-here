@@ -35,7 +35,7 @@ export async function GET(
     id: BaseUrl,
     link: BaseUrl,
     copyright: `All rights reserved ${new Date().getFullYear()}, ${
-      metaData.title
+      metaData.name
     }`,
     generator: "Feed for Node.js",
     feedLinks: {
@@ -45,10 +45,10 @@ export async function GET(
     },
   });
 
-  const allPosts = await getBlogPosts();
+  const allPosts = getBlogPosts();
 
   allPosts.forEach((post) => {
-    const postUrl = `${BaseUrl}blog/${post.slug}`;
+    const postUrl = `${BaseUrl}notes/${post.slug}`;
     const categories = post.metadata.tags
       ? post.metadata.tags.split(",").map((tag) => tag.trim())
       : [];

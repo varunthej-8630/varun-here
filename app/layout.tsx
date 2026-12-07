@@ -6,7 +6,9 @@ import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import Footer from "./components/footer";
 import { ThemeProvider } from "./components/theme-switch";
-import { metaData, socialLinks } from "./lib/config";
+import { metaData, personIdentity } from "./lib/config";
+import { getRootEntityGraph } from "./lib/schema";
+import { JsonLd } from "./components/json-ld";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -17,18 +19,26 @@ export const metadata: Metadata = {
   metadataBase: new URL(metaData.baseUrl),
   title: {
     default: metaData.title,
-    template: `%s | ${metaData.name}`,
+    template: `%s | ${metaData.name} (Varunthej)`,
   },
   description: metaData.description,
   keywords: metaData.keywords,
   authors: [{ name: metaData.name, url: metaData.baseUrl }],
   creator: metaData.name,
+  publisher: metaData.name,
   openGraph: {
-    images: metaData.ogImage,
+    images: [
+      {
+        url: metaData.ogImage,
+        width: 1200,
+        height: 630,
+        alt: metaData.title,
+      },
+    ],
     title: metaData.title,
     description: metaData.description,
-    url: metaData.baseUrl,
-    siteName: metaData.name,
+    url: `${metaData.baseUrl}/`,
+    siteName: `${personIdentity.fullName} (${personIdentity.alternateNames[1]})`,
     locale: "en_US",
     type: "website",
   },
@@ -47,36 +57,19 @@ export const metadata: Metadata = {
     title: metaData.title,
     description: metaData.description,
     card: "summary_large_image",
+    images: [metaData.ogImage],
   },
   icons: {
-    icon: "/favicon.ico",
+    icon: personIdentity.portraitPath,
+    apple: personIdentity.portraitPath,
   },
   alternates: {
-    canonical: metaData.baseUrl,
     types: {
       "application/rss+xml": "/rss.xml",
       "application/atom+xml": "/atom.xml",
       "application/feed+json": "/feed.json",
     },
   },
-};
-
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  name: metaData.name,
-  url: metaData.baseUrl,
-  jobTitle: "Founder & Engineer",
-  description: metaData.description,
-  sameAs: [socialLinks.github, socialLinks.linkedin],
-  knowsAbout: [
-    "Artificial Intelligence",
-    "Computer Vision",
-    "Embedded Systems",
-    "Edge AI",
-    "IoT",
-    "FPGA",
-  ],
 };
 
 export default function RootLayout({
@@ -87,10 +80,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.className}`} suppressHydrationWarning>
       <head>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
+        <JsonLd data={getRootEntityGraph()} />
         <link
           rel="alternate"
           type="application/rss+xml"

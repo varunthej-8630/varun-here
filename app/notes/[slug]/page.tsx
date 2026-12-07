@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { CustomMDX } from "app/components/mdx";
 import { formatDate, getBlogPosts } from "app/lib/posts";
 import { metaData } from "app/lib/config";
+import { getNotePostSchema } from "app/lib/schema";
+import { JsonLd } from "app/components/json-ld";
 
 export async function generateStaticParams() {
   let posts = getBlogPosts();
@@ -37,11 +39,15 @@ export async function generateMetadata({
   return {
     title: `${title} | Notes from the Build`,
     description,
+    alternates: {
+      canonical: `${metaData.baseUrl}/notes/${post.slug}`,
+    },
     openGraph: {
       title,
       description,
       type: "article",
       publishedTime,
+      authors: [metaData.name],
       url: `${metaData.baseUrl}/notes/${post.slug}`,
       images: [
         {
@@ -81,27 +87,15 @@ export default async function NotePage({
         </Link>
       </div>
 
-      <script
-        type="application/ld+json"
-        suppressHydrationWarning
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BlogPosting",
-            headline: post.metadata.title,
-            datePublished: post.metadata.publishedAt,
-            dateModified: post.metadata.publishedAt,
-            description: post.metadata.summary,
-            image: post.metadata.image
-              ? `${metaData.baseUrl}${post.metadata.image}`
-              : `/og?title=${encodeURIComponent(post.metadata.title)}`,
-            url: `${metaData.baseUrl}/notes/${post.slug}`,
-            author: {
-              "@type": "Person",
-              name: metaData.name,
-            },
-          }),
-        }}
+      <JsonLd
+        data={getNotePostSchema({
+          slug: post.slug,
+          title: post.metadata.title,
+          publishedAt: post.metadata.publishedAt,
+          summary: post.metadata.summary,
+          tags: post.metadata.tags,
+          image: post.metadata.image,
+        })}
       />
 
       <header className="space-y-3 border-b border-neutral-200/80 dark:border-neutral-800/80 pb-6">

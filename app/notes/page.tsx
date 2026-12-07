@@ -1,11 +1,25 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { formatDate, getBlogPosts } from "app/lib/posts";
+import { metaData } from "app/lib/config";
+import { getNotesPageSchema } from "app/lib/schema";
+import { JsonLd } from "app/components/json-ld";
 
 export const metadata: Metadata = {
-  title: "Notes From the Build — Parimi Varun Thej",
+  title: "Notes From the Build",
   description:
-    "Reflections, engineering notes, and lessons on computer vision, embedded hardware, startups, and building intelligent systems.",
+    "Engineering notes, reflections, and essays by Parimi Varun Thej (Varunthej) on computer vision, embedded hardware, CUSTOS, and Homies Digital Solutions Pvt. Ltd.",
+  alternates: {
+    canonical: "/notes",
+  },
+  openGraph: {
+    title: "Notes From the Build",
+    description:
+      "Engineering notes, reflections, and essays by Parimi Varun Thej (Varunthej) on computer vision, embedded hardware, CUSTOS, and Homies Digital Solutions Pvt. Ltd.",
+    url: `${metaData.baseUrl}/notes`,
+    type: "website",
+    images: [`${metaData.baseUrl}/og?title=${encodeURIComponent("Notes From the Build — Parimi Varun Thej")}`],
+  },
 };
 
 export default function NotesPage() {
@@ -19,6 +33,7 @@ export default function NotesPage() {
 
   return (
     <article className="py-6 space-y-10">
+      <JsonLd data={getNotesPageSchema()} />
       <div>
         <Link
           href="/"

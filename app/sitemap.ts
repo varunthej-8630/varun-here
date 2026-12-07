@@ -12,9 +12,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     lastModified: post.metadata.publishedAt,
   }));
 
+  let today = new Date().toISOString().split("T")[0];
   let routes = ["", "custos", "homies", "projects", "notes"].map((route) => ({
     url: route ? `${BaseUrl}${route}` : BaseUrl.replace(/\/$/, ""),
-    lastModified: new Date().toISOString().split("T")[0],
+    lastModified: today,
   }));
 
   return [...routes, ...notes];

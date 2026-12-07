@@ -3,12 +3,32 @@ import Image from "next/image";
 import Link from "next/link";
 import { FaLinkedinIn, FaGlobe } from "react-icons/fa6";
 import { TbMailFilled } from "react-icons/tb";
-import { ventures } from "app/lib/config";
+import { metaData, ventures } from "app/lib/config";
+import { getHomiesPageSchema } from "app/lib/schema";
+import { JsonLd } from "app/components/json-ld";
 
 export const metadata: Metadata = {
-  title: "Homies Digital Solutions PVT LTD — Prototyping, AI & Technical R&D",
+  title: "Homies Digital Solutions PVT LTD",
   description:
-    "Homies Digital Solutions PVT LTD is a founder-led technology company founded by Parimi Varun Thej to help students and early teams turn technical ideas into working prototypes, embedded systems, AI tools, and web platforms.",
+    "Homies Digital Solutions Pvt. Ltd. is a technology company founded by Parimi Varun Thej (Varunthej), focused on digital product development, embedded systems, AI tools, and engineering solutions.",
+  alternates: {
+    canonical: "/homies",
+  },
+  openGraph: {
+    title: "Homies Digital Solutions PVT LTD",
+    description:
+      "Homies Digital Solutions Pvt. Ltd., founded by Parimi Varun Thej (Varunthej), focuses on digital product development, embedded prototypes, and AI engineering solutions.",
+    url: `${metaData.baseUrl}/homies`,
+    type: "website",
+    images: [`${metaData.baseUrl}/og?title=${encodeURIComponent("Homies Digital Solutions Pvt. Ltd.")}`],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Homies Digital Solutions PVT LTD",
+    description:
+      "Technology company founded by Parimi Varun Thej (Varunthej) for digital product development and engineering solutions.",
+    images: [`${metaData.baseUrl}/og?title=${encodeURIComponent("Homies Digital Solutions Pvt. Ltd.")}`],
+  },
 };
 
 export default function HomiesPage() {
@@ -33,6 +53,7 @@ export default function HomiesPage() {
 
   return (
     <article className="py-6 space-y-14 sm:space-y-16">
+      <JsonLd data={getHomiesPageSchema()} />
       {/* Top back navigation */}
       <div>
         <Link
@@ -76,7 +97,11 @@ export default function HomiesPage() {
         </div>
 
         <p className="text-base sm:text-lg text-neutral-700 dark:text-neutral-300 leading-relaxed max-w-3xl pt-1">
-          Homies Digital Solutions PVT LTD is the technology company I founded to help students, builders, and early teams turn technical ideas into working projects, prototypes, and products.
+          Homies Digital Solutions PVT LTD (Homies Digital Solutions Pvt. Ltd.) is the technology company founded by{" "}
+          <Link href="/" className="underline underline-offset-4 decoration-neutral-400 hover:text-neutral-950 dark:hover:text-white">
+            Parimi Varun Thej (Varun Thej / Varunthej)
+          </Link>{" "}
+          to focus on digital product development, engineering solutions, and helping builders turn technical ideas into working prototypes and products.
         </p>
 
         {/* Studio quick contacts / links */}

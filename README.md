@@ -34,7 +34,7 @@ Open [http://localhost:3000](http://localhost:3000) to view the site.
 
 ## 🌐 Connect
 
-- **Website**: [varunthej.me](https://varunthej.me)
+- **Website**: [varun-here.vercel.app](https://varun-here.vercel.app)
 - **LinkedIn**: [linkedin.com/in/parimi-v-342486372](https://www.linkedin.com/in/parimi-v-342486372/)
 - **GitHub**: [@varunthej-8630](https://github.com/varunthej-8630)
 - **Email**: `varunthejparimi.here@gmail.com`

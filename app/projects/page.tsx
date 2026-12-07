@@ -2,16 +2,38 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { FaGithub } from "react-icons/fa6";
 import { labProjects } from "app/lib/projects-data";
+import { metaData } from "app/lib/config";
+import { getProjectsPageSchema } from "app/lib/schema";
+import { JsonLd } from "app/components/json-ld";
 
 export const metadata: Metadata = {
-  title: "The Lab — Technical Experiments & Prototypes",
+  title: "Engineering Projects & Lab",
   description:
-    "Explore technical projects, embedded hardware systems, computer vision prototypes, and HCI experiments built by Parimi Varun Thej.",
+    "Technical projects, embedded hardware systems, FPGA designs, IoT devices, computer vision models, and HCI prototypes built by Parimi Varun Thej (Varunthej).",
+  alternates: {
+    canonical: "/projects",
+  },
+  openGraph: {
+    title: "Engineering Projects & Lab",
+    description:
+      "Explore embedded systems, FPGA surveillance, IoT hardware, computer vision, and HCI prototypes built by Parimi Varun Thej.",
+    url: `${metaData.baseUrl}/projects`,
+    type: "website",
+    images: [`${metaData.baseUrl}/og?title=${encodeURIComponent("Engineering Projects — Parimi Varun Thej")}`],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Engineering Projects & Lab",
+    description:
+      "Embedded systems, FPGA, IoT, computer vision, and HCI prototypes built by Parimi Varun Thej.",
+    images: [`${metaData.baseUrl}/og?title=${encodeURIComponent("Engineering Projects — Parimi Varun Thej")}`],
+  },
 };
 
 export default function ProjectsPage() {
   return (
     <article className="py-6 space-y-12">
+      <JsonLd data={getProjectsPageSchema(labProjects)} />
       {/* Back button */}
       <div>
         <Link
@@ -34,7 +56,11 @@ export default function ProjectsPage() {
           Before there was a product, there were experiments.
         </p>
         <p className="text-sm sm:text-base text-neutral-700 dark:text-neutral-300 leading-relaxed max-w-2xl pt-1">
-          A structured index of hardware prototypes, vision models, assistive devices, and digital systems built across 2023–2026.
+          A structured index of hardware prototypes, vision models, assistive devices, and digital systems built by{" "}
+          <Link href="/" className="underline underline-offset-4 decoration-neutral-400 hover:text-neutral-950 dark:hover:text-white">
+            Parimi Varun Thej (Varunthej)
+          </Link>{" "}
+          across 2023–2026.
         </p>
       </header>
 

@@ -18,7 +18,7 @@ export function GET(request: Request) {
         <div tw="flex items-center justify-between">
           <div tw="flex items-center">
             <span tw="font-bold text-xl tracking-widest uppercase text-neutral-100">
-              PARIMI VARUN THEJ
+              PARIMI VARUN THEJ · VARUNTHEJ
             </span>
           </div>
           <span
@@ -42,7 +42,7 @@ export function GET(request: Request) {
           tw="flex items-center justify-between pt-6 text-sm text-neutral-500"
           style={{ borderTop: "1px solid #27272a" }}
         >
-          <span>varunthej.me</span>
+          <span>varun-here.vercel.app</span>
           <span>STILL BUILDING.</span>
         </div>
       </div>

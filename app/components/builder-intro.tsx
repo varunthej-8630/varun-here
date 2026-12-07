@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ventures } from "app/lib/config";
+import { personIdentity, ventures } from "app/lib/config";
 
 export function BuilderIntro() {
   return (
@@ -10,11 +10,15 @@ export function BuilderIntro() {
           02 / THE BUILDER
         </span>
         <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-neutral-950 dark:text-white">
-          I build things.
+          About Parimi Varun Thej
         </h2>
-        <p className="text-base text-neutral-600 dark:text-neutral-300 leading-relaxed max-w-2xl">
-          I started with electronics and embedded systems, moved into computer vision and AI, and eventually started building products around real-world problems.
-        </p>
+        <div className="space-y-3 text-base text-neutral-600 dark:text-neutral-300 leading-relaxed max-w-2xl">
+          <p>{personIdentity.biography[0]}</p>
+          <p>{personIdentity.biography[1]}</p>
+          <p className="text-sm text-neutral-500 dark:text-neutral-400">
+            With an engineering foundation in Electronics &amp; Communication Engineering from {personIdentity.alumniOf.name}, his work bridges embedded hardware, FPGA logic, IoT devices, and applied computer vision.
+          </p>
+        </div>
       </div>
 
       {/* Dual Ventures Showcase */}

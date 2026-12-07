@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { FaGithub, FaLinkedinIn } from "react-icons/fa6";
 import { TbMailFilled } from "react-icons/tb";
-import { metaData, socialLinks } from "app/lib/config";
+import { socialLinks } from "app/lib/config";
 
 export function Hero() {
   return (
@@ -14,7 +14,7 @@ export function Hero() {
         {/* Text Content */}
         <div className="space-y-4 max-w-2xl">
           <p className="font-mono text-xs uppercase tracking-widest text-neutral-500 dark:text-neutral-400">
-            FOUNDER · ENGINEER · BUILDER
+            PARIMI VARUN THEJ · FOUNDER · ENGINEER · BUILDER
           </p>
 
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-neutral-950 dark:text-white leading-[1.12]">
@@ -22,8 +22,7 @@ export function Hero() {
           </h1>
 
           <p className="text-base sm:text-lg text-neutral-600 dark:text-neutral-300 leading-relaxed pt-2">
-            I build across AI, computer vision, embedded systems and IoT — turning
-            ideas into working systems, products and experiments.
+            I&apos;m <strong className="font-semibold text-neutral-900 dark:text-white">Parimi Varun Thej</strong> (also known as <strong className="font-semibold text-neutral-900 dark:text-white">Varun Thej</strong> or <strong className="font-semibold text-neutral-900 dark:text-white">Varunthej</strong>) — an Indian technology founder and independent builder working across AI, computer vision, embedded systems, IoT and product development.
           </p>
 
           {/* Action Buttons & Socials */}
@@ -77,7 +76,7 @@ export function Hero() {
             <div className="w-32 h-32 sm:w-40 sm:h-40 md:w-44 md:h-44 rounded-2xl overflow-hidden border-2 border-neutral-200 dark:border-neutral-800 bg-neutral-100 dark:bg-neutral-900 shadow-md">
               <Image
                 src="/profile.png"
-                alt="Parimi Varun Thej"
+                alt="Parimi Varun Thej (Varunthej) — Founder, Engineer & Builder"
                 width={176}
                 height={176}
                 priority

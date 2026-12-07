@@ -48,7 +48,7 @@ export function CustosShowcase() {
       {/* Flagship Description Box */}
       <div className="p-6 sm:p-8 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-neutral-50/70 dark:bg-neutral-900/50 space-y-6">
         <p className="text-base sm:text-lg text-neutral-700 dark:text-neutral-200 leading-relaxed max-w-3xl">
-          CUSTOS is an AI-powered surveillance and security intelligence system I am building to bring proactive understanding to existing camera infrastructure — turning passive video streams into real-time spatial awareness and threat prevention.
+          CUSTOS is an AI-powered surveillance and security intelligence initiative founded by Parimi Varun Thej (Varunthej) to bring proactive understanding to existing camera infrastructure — turning passive video streams into real-time spatial awareness and threat prevention.
         </p>
 
         {/* Core Areas Pills */}

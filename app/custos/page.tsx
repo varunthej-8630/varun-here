@@ -2,16 +2,38 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { FaGithub } from "react-icons/fa6";
 import { custosPipeline, custosEvolutionStages } from "app/lib/custos-data";
+import { metaData } from "app/lib/config";
+import { getCustosPageSchema } from "app/lib/schema";
+import { JsonLd } from "app/components/json-ld";
 
 export const metadata: Metadata = {
-  title: "CUSTOS — AI-Powered Security & Surveillance Intelligence",
+  title: "CUSTOS — AI Security & Surveillance Intelligence",
   description:
-    "In-depth technical case study of CUSTOS: an AI surveillance and proactive intelligence system built to bring computer vision, multi-object tracking, and behavioral risk scoring to existing camera infrastructure.",
+    "CUSTOS is an AI-powered surveillance and security intelligence initiative founded by Parimi Varun Thej (Varunthej), bringing computer vision, multi-object tracking, and behavioral risk scoring to existing camera infrastructure.",
+  alternates: {
+    canonical: "/custos",
+  },
+  openGraph: {
+    title: "CUSTOS — AI Security & Surveillance Intelligence",
+    description:
+      "Technical case study of CUSTOS, an AI-powered surveillance and security intelligence system founded by Parimi Varun Thej (Varunthej).",
+    url: `${metaData.baseUrl}/custos`,
+    type: "website",
+    images: [`${metaData.baseUrl}/og?title=${encodeURIComponent("CUSTOS — AI Security Intelligence")}`],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "CUSTOS — AI Security & Surveillance Intelligence",
+    description:
+      "Technical case study of CUSTOS, founded by Parimi Varun Thej (Varunthej).",
+    images: [`${metaData.baseUrl}/og?title=${encodeURIComponent("CUSTOS — AI Security Intelligence")}`],
+  },
 };
 
 export default function CustosPage() {
   return (
     <article className="py-6 space-y-14 sm:space-y-16">
+      <JsonLd data={getCustosPageSchema()} />
       {/* Top back navigation */}
       <div>
         <Link
@@ -41,7 +63,11 @@ export default function CustosPage() {
         </p>
 
         <p className="text-base sm:text-lg text-neutral-700 dark:text-neutral-300 leading-relaxed max-w-3xl pt-2">
-          CUSTOS is an AI-powered surveillance and security intelligence system I am building to bring real-time intelligence to existing camera infrastructure. Instead of functioning as passive recording devices, cameras become proactive sensors capable of detecting anomalies, tracking spatial movement, and scoring behavioral risk before incidents escalate.
+          CUSTOS is an AI-powered surveillance and security intelligence initiative founded and developed by{" "}
+          <Link href="/" className="underline underline-offset-4 decoration-neutral-400 hover:text-neutral-950 dark:hover:text-white">
+            Parimi Varun Thej (Varunthej)
+          </Link>{" "}
+          to bring real-time intelligence to existing camera infrastructure. Instead of functioning as passive recording devices, cameras become proactive sensors capable of detecting anomalies, tracking spatial movement, and scoring behavioral risk before incidents escalate.
         </p>
       </header>
 

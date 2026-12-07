@@ -34,7 +34,7 @@ export function GET(request: Request) {
             {title}
           </h1>
           <p tw="text-xl text-neutral-400 mt-4 max-w-2xl">
-            CUSTOS · HOMIES STUDIO · AI · COMPUTER VISION · EMBEDDED SYSTEMS
+            CUSTOS · HOMIES DIGITAL SOLUTIONS PVT LTD · AI · COMPUTER VISION · EMBEDDED SYSTEMS
           </p>
         </div>
 

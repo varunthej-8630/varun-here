@@ -5,12 +5,12 @@ export const metaData = {
   role: "Founder · Engineer · Builder",
   headline: "Building intelligent systems where AI meets the physical world.",
   bio: "I build across AI, computer vision, embedded systems and IoT — turning ideas into working systems, products and experiments.",
-  location: "Guntur, India",
+  location: "India",
   email: "varunthejparimi.here@gmail.com",
   phone: "+91 93928 81913",
   ogImage: "/opengraph-image.png",
   description:
-    "Personal founder portfolio of Parimi Varun Thej. Founder of CUSTOS (AI security intelligence) and Homies Studio. Building intelligent systems across AI, computer vision, embedded hardware, and IoT.",
+    "Personal founder portfolio of Parimi Varun Thej. Founder of CUSTOS (AI security intelligence) and Homies Digital Solutions PVT LTD. Building intelligent systems across AI, computer vision, embedded hardware, and IoT.",
   keywords: [
     "Parimi Varun Thej",
     "Varun Thej",
@@ -19,7 +19,7 @@ export const metaData = {
     "Builder",
     "CUSTOS",
     "CUSTOS AI",
-    "Homies Studio",
+    "Homies Digital Solutions PVT LTD",
     "Computer Vision",
     "Edge AI",
     "Embedded Systems",
@@ -56,7 +56,7 @@ export const ventures = {
     github: "https://github.com/varunthej-8630",
   },
   homies: {
-    name: "HOMIES STUDIO",
+    name: "Homies Digital Solutions PVT LTD",
     role: "Founder & Technical Lead",
     status: "Active · Building",
     tagline: "Building for others while building for myself.",

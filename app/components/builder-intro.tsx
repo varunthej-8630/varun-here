@@ -51,7 +51,7 @@ export function BuilderIntro() {
           </div>
         </Link>
 
-        {/* Venture 2: HOMIES STUDIO */}
+        {/* Venture 2: Homies Digital Solutions PVT LTD */}
         <Link
           href={ventures.homies.href}
           className="group relative p-6 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-neutral-50/50 dark:bg-neutral-900/40 hover:border-neutral-400 dark:hover:border-neutral-600 transition-all flex flex-col justify-between"
@@ -61,13 +61,13 @@ export function BuilderIntro() {
               <span className="font-mono text-xs px-2 py-0.5 rounded bg-neutral-200/70 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 font-semibold">
                 {ventures.homies.role}
               </span>
-              <div className="w-6 h-6 rounded bg-black flex items-center justify-center p-0.5 border border-neutral-700">
+              <div className="h-6 rounded bg-white flex items-center justify-center px-1.5 py-0.5 border border-neutral-200 dark:border-neutral-700">
                 <Image
                   src="/homies-logo.png"
-                  alt="Homies"
-                  width={24}
-                  height={24}
-                  className="w-full h-full object-contain"
+                  alt="Homies Digital Solutions PVT LTD"
+                  width={60}
+                  height={20}
+                  className="h-4 w-auto object-contain"
                 />
               </div>
             </div>

@@ -23,7 +23,7 @@ export default function Page() {
       {/* 03 — CUSTOS (FLAGSHIP) */}
       <CustosShowcase />
 
-      {/* 04 — HOMIES STUDIO */}
+      {/* 04 — HOMIES DIGITAL SOLUTIONS PVT LTD */}
       <HomiesShowcase />
 
       {/* 05 — THE LAB */}

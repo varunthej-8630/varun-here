@@ -88,7 +88,7 @@ export function ContactSection() {
             <span>GITHUB</span>
           </a>
           <span>·</span>
-          <span>LOCATION: GUNTUR, INDIA</span>
+          <span>LOCATION: INDIA</span>
         </div>
       </div>
     </section>

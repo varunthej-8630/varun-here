@@ -6,9 +6,9 @@ import { TbMailFilled } from "react-icons/tb";
 import { ventures } from "app/lib/config";
 
 export const metadata: Metadata = {
-  title: "Homies Studio — Technology Studio for Prototyping & R&D",
+  title: "Homies Digital Solutions PVT LTD — Prototyping, AI & Technical R&D",
   description:
-    "Homies Studio is a founder-led technology studio founded by Parimi Varun Thej to help students and early teams turn technical ideas into working prototypes, embedded systems, AI tools, and web platforms.",
+    "Homies Digital Solutions PVT LTD is a founder-led technology company founded by Parimi Varun Thej to help students and early teams turn technical ideas into working prototypes, embedded systems, AI tools, and web platforms.",
 };
 
 export default function HomiesPage() {
@@ -55,19 +55,19 @@ export default function HomiesPage() {
         </div>
 
         <div className="flex flex-col sm:flex-row sm:items-center gap-6">
-          <div className="shrink-0 w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden border border-neutral-200 dark:border-neutral-800 bg-black flex items-center justify-center p-2 shadow-md">
+          <div className="shrink-0 h-16 sm:h-20 px-4 py-2.5 rounded-2xl overflow-hidden border border-neutral-200 dark:border-neutral-700 bg-white flex items-center justify-center shadow-md">
             <Image
               src="/homies-logo.png"
-              alt="Homies Studio Logo"
-              width={96}
-              height={96}
+              alt="Homies Digital Solutions PVT LTD Logo"
+              width={180}
+              height={60}
               priority
-              className="w-full h-full object-contain"
+              className="h-full w-auto object-contain"
             />
           </div>
           <div>
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-neutral-950 dark:text-white">
-              HOMIES STUDIO
+              Homies Digital Solutions PVT LTD
             </h1>
             <p className="font-mono text-base text-neutral-600 dark:text-neutral-300 mt-1">
               {ventures.homies.tagline}
@@ -76,7 +76,7 @@ export default function HomiesPage() {
         </div>
 
         <p className="text-base sm:text-lg text-neutral-700 dark:text-neutral-300 leading-relaxed max-w-3xl pt-1">
-          Homies Studio is the technology studio I founded to help students, builders, and early teams turn technical ideas into working projects, prototypes, and products.
+          Homies Digital Solutions PVT LTD is the technology company I founded to help students, builders, and early teams turn technical ideas into working projects, prototypes, and products.
         </p>
 
         {/* Studio quick contacts / links */}
@@ -119,14 +119,14 @@ export default function HomiesPage() {
           01 / STUDIO PHILOSOPHY
         </span>
         <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-neutral-950 dark:text-white">
-          Why Homies Studio Exists
+          Why Homies Digital Solutions PVT LTD Exists
         </h2>
         <div className="p-6 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-neutral-50/40 dark:bg-neutral-900/30 space-y-4 text-sm sm:text-base text-neutral-700 dark:text-neutral-300 leading-relaxed">
           <p>
             Building products requires navigating multiple domains simultaneously: firmware, circuit design, computer vision, user interfaces, and cloud backends. Many students and early founders get stuck when their idea spans both physical hardware and modern software.
           </p>
           <p>
-            Homies Studio bridges that gap. It is a technical execution engine where we design, build, and debug working prototypes rapidly.
+            Homies Digital Solutions PVT LTD bridges that gap. It is a technical execution engine where we design, build, and debug working prototypes rapidly.
           </p>
 
           <div className="pt-3 border-t border-neutral-200 dark:border-neutral-800 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-mono">
@@ -140,7 +140,7 @@ export default function HomiesPage() {
             </div>
             <div className="p-3 rounded bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800">
               <span className="font-bold text-neutral-900 dark:text-neutral-100 block mb-1">
-                HOMIES STUDIO
+                Homies Digital Solutions PVT LTD
               </span>
               <span className="text-neutral-500">
                 Building technology and executing prototypes with other builders.
@@ -188,7 +188,7 @@ export default function HomiesPage() {
         </h2>
         <div className="p-6 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-neutral-50/60 dark:bg-neutral-900/40 space-y-3">
           <p className="text-sm sm:text-base text-neutral-700 dark:text-neutral-300 leading-relaxed">
-            Whether you are a student team preparing an ambitious hardware project, a founder validating an MVP, or an organization requiring custom embedded R&amp;D, Homies Studio delivers focused technical execution.
+            Whether you are a student team preparing an ambitious hardware project, a founder validating an MVP, or an organization requiring custom embedded R&amp;D, Homies Digital Solutions PVT LTD delivers focused technical execution.
           </p>
 
           <div className="pt-4 flex flex-wrap items-center gap-3">

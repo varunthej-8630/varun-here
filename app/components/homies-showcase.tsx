@@ -32,7 +32,7 @@ export function HomiesShowcase() {
             04 / THE STUDIO
           </span>
           <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-neutral-950 dark:text-white mt-1">
-            HOMIES STUDIO
+            Homies Digital Solutions PVT LTD
           </h2>
           <p className="font-mono text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 mt-1">
             {ventures.homies.tagline}
@@ -43,20 +43,20 @@ export function HomiesShowcase() {
           href="/homies"
           className="inline-flex items-center gap-2 px-3.5 py-2 rounded border border-neutral-300 dark:border-neutral-700 font-mono text-xs font-semibold text-neutral-900 dark:text-neutral-100 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors w-fit"
         >
-          EXPLORE HOMIES STUDIO →
+          EXPLORE HOMIES DIGITAL SOLUTIONS →
         </Link>
       </div>
 
       <div className="p-6 sm:p-8 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-neutral-50/70 dark:bg-neutral-900/50 space-y-6">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div className="flex items-start sm:items-center gap-4">
-            <div className="shrink-0 w-16 h-16 sm:w-20 sm:h-20 rounded-xl overflow-hidden border border-neutral-200 dark:border-neutral-800 bg-black flex items-center justify-center p-1.5 shadow-sm">
+            <div className="shrink-0 h-14 sm:h-16 px-3 py-2 rounded-xl overflow-hidden border border-neutral-200 dark:border-neutral-700 bg-white flex items-center justify-center shadow-sm">
               <Image
                 src="/homies-logo.png"
-                alt="Homies Studio Logo"
-                width={80}
-                height={80}
-                className="w-full h-full object-contain"
+                alt="Homies Digital Solutions PVT LTD Logo"
+                width={150}
+                height={50}
+                className="h-full w-auto object-contain"
               />
             </div>
             <div>

@@ -49,15 +49,15 @@ export const journeyTimeline: TimelineItem[] = [
   },
   {
     year: "2025",
-    title: "Founding CUSTOS & Homies Studio",
+    title: "Founding CUSTOS & Homies Digital Solutions PVT LTD",
     subtitle: "From individual experiments to founder ventures",
     type: "venture",
     period: "Jan 2025 – Present",
     role: "Founder",
-    organization: "CUSTOS & Homies Studio",
+    organization: "CUSTOS & Homies Digital Solutions PVT LTD",
     description:
-      "Launched CUSTOS as an AI-powered surveillance intelligence system and founded Homies Studio to partner with students and early teams turning technical ideas into working products.",
-    tags: ["CUSTOS", "Homies Studio", "Computer Vision", "Prototyping"],
+      "Launched CUSTOS as an AI-powered surveillance intelligence system and founded Homies Digital Solutions PVT LTD to partner with students and early teams turning technical ideas into working products.",
+    tags: ["CUSTOS", "Homies Digital Solutions PVT LTD", "Computer Vision", "Prototyping"],
   },
   {
     year: "2024",
@@ -94,7 +94,7 @@ export const achievements: AchievementItem[] = [
     detail: "AI-powered surveillance intelligence system bringing proactive understanding to existing camera infrastructure.",
   },
   {
-    title: "Founder of Homies Studio",
+    title: "Founder of Homies Digital Solutions PVT LTD",
     category: "Ventures",
     detail: "Founder-led tech studio building prototypes, embedded hardware, and AI tools with early builders.",
   },
@@ -134,7 +134,7 @@ export const educationInfo = {
   degree: "B.Tech in Electronics & Communication Engineering",
   institution: "Vignan's Foundation for Science, Technology and Research",
   period: "2022 – 2026",
-  location: "Guntur, India",
+  location: "India",
   cgpa: "7.3",
   coursework: [
     "Digital Signal Processing",

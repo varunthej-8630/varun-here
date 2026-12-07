@@ -61,7 +61,7 @@ export default function Footer() {
       </div>
 
       <div className="mt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between text-[11px] text-neutral-400 dark:text-neutral-500 border-t border-neutral-100 dark:border-neutral-800/60 pt-4">
-        <p>© {YEAR} Parimi Varun Thej. Guntur, India.</p>
+        <p>© {YEAR} Parimi Varun Thej. India.</p>
         <p className="font-mono">Built with Nextfolio · Next.js · React</p>
       </div>
     </footer>

@@ -2,7 +2,7 @@
 
 > **"Building intelligent systems where AI meets the physical world."**
 
-The personal founder portfolio of **Parimi Varun Thej** — Founder of [CUSTOS](https://github.com/varunthej-8630) (AI surveillance & security intelligence) and [Homies Studio](https://www.homiesstudio.com) (Technology studio for prototyping & technical R&D).
+The personal founder portfolio of **Parimi Varun Thej** — Founder of [CUSTOS](https://github.com/varunthej-8630) (AI surveillance & security intelligence) and [Homies Digital Solutions PVT LTD](https://www.homiesstudio.com) (Technology company for prototyping & technical R&D).
 
 ---
 
@@ -38,4 +38,4 @@ Open [http://localhost:3000](http://localhost:3000) to view the site.
 - **LinkedIn**: [linkedin.com/in/parimi-v-342486372](https://www.linkedin.com/in/parimi-v-342486372/)
 - **GitHub**: [@varunthej-8630](https://github.com/varunthej-8630)
 - **Email**: `varunthejparimi.here@gmail.com`
-- **Homies Studio**: [homiesstudio.com](https://www.homiesstudio.com)
+- **Homies Digital Solutions PVT LTD**: [homiesstudio.com](https://www.homiesstudio.com)

@@ -17,6 +17,9 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL(metaData.baseUrl),
+  verification: {
+    google: "bIvAS8fyq3jDzW2AhHxbS2toknBaW8sFm8RcZJeD9rU",
+  },
   title: {
     default: metaData.title,
     template: `%s | ${metaData.name} (Varunthej)`,

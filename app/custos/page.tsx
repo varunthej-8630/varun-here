@@ -48,11 +48,19 @@ export default function CustosPage() {
       <header className="space-y-4 border-b border-neutral-200/80 dark:border-neutral-800/80 pb-10">
         <div className="flex flex-wrap items-center gap-2">
           <span className="font-mono text-xs px-2.5 py-1 rounded bg-neutral-900 text-white dark:bg-neutral-100 dark:text-neutral-900 font-bold">
-            FLAGSHIP VENTURE
+            RTIH INCUBATED STARTUP
           </span>
           <span className="font-mono text-xs px-2.5 py-1 rounded bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
             Jan 2025 – Present
           </span>
+          <a
+            href="https://custos-hub.vercel.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-mono text-xs px-2.5 py-1 rounded border border-neutral-300 dark:border-neutral-700 text-neutral-700 dark:text-neutral-300 hover:text-neutral-950 dark:hover:text-white transition-colors"
+          >
+            custos-hub.vercel.app ↗
+          </a>
         </div>
 
         <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-neutral-950 dark:text-white">
@@ -63,11 +71,11 @@ export default function CustosPage() {
         </p>
 
         <p className="text-base sm:text-lg text-neutral-700 dark:text-neutral-300 leading-relaxed max-w-3xl pt-2">
-          CUSTOS is an AI-powered surveillance and security intelligence initiative founded and developed by{" "}
+          CUSTOS is a 5-stage AI-powered surveillance platform founded and developed by{" "}
           <Link href="/" className="underline underline-offset-4 decoration-neutral-400 hover:text-neutral-950 dark:hover:text-white">
             Parimi Varun Thej (Varunthej)
           </Link>{" "}
-          to bring real-time intelligence to existing camera infrastructure. Instead of functioning as passive recording devices, cameras become proactive sensors capable of detecting anomalies, tracking spatial movement, and scoring behavioral risk before incidents escalate.
+          and incubated under RTIH (Research &amp; Technology Innovation Hub). Built to upgrade any existing CCTV setup without replacing hardware, Stage 1 (Anomaly Detection Engine) is complete with live web monitoring via Cloudflare Tunnel, and Stage 2 is currently in progress.
         </p>
       </header>
 
@@ -272,28 +280,40 @@ export default function CustosPage() {
         <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-neutral-950 dark:text-white">
           Recognition &amp; Ecosystem Engagement
         </h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
           <div className="p-4 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-neutral-50/40 dark:bg-neutral-900/30">
             <span className="font-mono text-[10px] text-neutral-500 block mb-1">
-              INTERNATIONAL STAGE
+              INTERNATIONAL GRAND FINALE · TEAM IC26P03311
             </span>
             <h4 className="text-sm font-bold text-neutral-900 dark:text-neutral-100 mb-1">
-              IEEE YESIST12
+              IEEE YESIST12 2026 (Indonesia)
             </h4>
             <p className="text-xs text-neutral-600 dark:text-neutral-400 leading-relaxed">
-              Presented technical project architecture in international innovation forum, receiving valuable peer and jury feedback.
+              Selected among 2,000+ global entries (after KL University prelims, Apr 2026) under Innovation Challenge (UN SDG 11) to represent India at BSI Convention Centre, Jakarta (2–3 Oct 2026, Hybrid).
             </p>
           </div>
 
           <div className="p-4 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-neutral-50/40 dark:bg-neutral-900/30">
             <span className="font-mono text-[10px] text-neutral-500 block mb-1">
-              INNOVATION ECOSYSTEM
+              SHORTLISTED IDEA PRESENTATION · CO-PI
             </span>
             <h4 className="text-sm font-bold text-neutral-900 dark:text-neutral-100 mb-1">
-              RTIH &amp; C-DAC Proposals
+              C-DAC Bangalore ISC02
             </h4>
             <p className="text-xs text-neutral-600 dark:text-neutral-400 leading-relaxed">
-              Engaged with regional technology innovation hubs and authored technical R&amp;D proposals targeting edge surveillance compute optimization.
+              Shortlisted (Nov–Dec 2025) with PI Dr. N V R Vikram G for Edge-AI Human Activity Recognition (YOLOv8-Pose + ST-GCN + Markov Engine) achieving &lt; 200 ms MQTT alerts on &lt; 15W edge gateways.
+            </p>
+          </div>
+
+          <div className="p-4 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-neutral-50/40 dark:bg-neutral-900/30">
+            <span className="font-mono text-[10px] text-neutral-500 block mb-1">
+              INCUBATION &amp; STARTUP PITCHES
+            </span>
+            <h4 className="text-sm font-bold text-neutral-900 dark:text-neutral-100 mb-1">
+              RTIH · T-Hub · SAP &amp; MSME
+            </h4>
+            <p className="text-xs text-neutral-600 dark:text-neutral-400 leading-relaxed">
+              Incubated under RTIH (Research &amp; Technology Innovation Hub); pitched CUSTOS at SAP and MSME innovation programs and met NEC Corporation at T-Hub, Hyderabad.
             </p>
           </div>
         </div>
@@ -309,11 +329,11 @@ export default function CustosPage() {
         </h2>
         <div className="p-6 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-neutral-50/60 dark:bg-neutral-900/40 space-y-3">
           <p className="text-sm sm:text-base text-neutral-700 dark:text-neutral-300 leading-relaxed">
-            CUSTOS is under active development. Current engineering focuses on refining edge hardware efficiency (TensorRT quantization), reducing false-positive rates in crowded spatial environments, and building an intuitive multi-camera zone configuration interface.
+            Stage 1 (Anomaly Detection Engine) is complete in Python with YOLO detection, tracking, behavioural risk scoring, custom zones, and live web access via Cloudflare Tunnel. Currently building Stage 2 (stabilized tracking, smart alert cooldown filtering, and Guard Mode), while advancing the full 5-stage roadmap: Detection → Tracking → Advanced AI → Eldercare → Core Hub.
           </p>
           <div className="flex items-center gap-2 font-mono text-xs text-neutral-600 dark:text-neutral-400 pt-2 border-t border-neutral-200 dark:border-neutral-800">
             <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            <span>Next Target: Multi-node camera synchronization &amp; lightweight edge deployment.</span>
+            <span>Next Target: Stage 2 Guard Mode &amp; INT8 TensorRT edge deployment.</span>
           </div>
         </div>
       </section>
@@ -330,15 +350,25 @@ export default function CustosPage() {
             </p>
           </div>
 
-          <a
-            href="https://github.com/varunthej-8630"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-neutral-900 text-white dark:bg-neutral-100 dark:text-neutral-900 font-mono text-xs font-semibold hover:opacity-90 transition-opacity w-fit"
-          >
-            <FaGithub className="w-4 h-4" />
-            <span>VIEW ON GITHUB →</span>
-          </a>
+          <div className="flex flex-wrap items-center gap-2.5">
+            <a
+              href="https://custos-hub.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded border border-neutral-300 dark:border-neutral-700 font-mono text-xs font-semibold text-neutral-800 dark:text-neutral-200 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors w-fit"
+            >
+              <span>CUSTOS-HUB.VERCEL.APP ↗</span>
+            </a>
+            <a
+              href="https://github.com/varunthej-8630/CUSTOS---2.8-v-"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-neutral-900 text-white dark:bg-neutral-100 dark:text-neutral-900 font-mono text-xs font-semibold hover:opacity-90 transition-opacity w-fit"
+            >
+              <FaGithub className="w-4 h-4" />
+              <span>VIEW ON GITHUB →</span>
+            </a>
+          </div>
         </div>
       </section>
     </article>

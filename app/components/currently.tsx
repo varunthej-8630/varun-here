@@ -14,7 +14,7 @@ export function Currently() {
 
       <div className="p-6 sm:p-8 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-neutral-50/50 dark:bg-neutral-900/40 space-y-4">
         <p className="text-base sm:text-lg text-neutral-800 dark:text-neutral-200 leading-relaxed max-w-3xl">
-          The technical system is only one part of the problem. I&apos;m now exploring what it takes to turn the work into something people actually need, use and value.
+          Building Stage 2 of CUSTOS (under RTIH) while scaling Homies Digital Solutions Pvt. Ltd. — turning technical ideas into pitches, deployed products, and real client outcomes.
         </p>
 
         <div className="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-neutral-200/60 dark:border-neutral-800/60">
@@ -23,7 +23,7 @@ export function Currently() {
               PRIMARY FOCUS:
             </span>
             <span className="font-mono text-xs px-2.5 py-1 rounded bg-neutral-200/70 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200">
-              CUSTOS Edge AI &amp; Spatial Surveillance
+              CUSTOS Stage 2 &amp; Homies Digital Solutions
             </span>
           </div>
 

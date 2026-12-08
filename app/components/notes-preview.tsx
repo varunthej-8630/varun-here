@@ -10,7 +10,7 @@ export function NotesPreview() {
       }
       return 1;
     })
-    .slice(0, 4);
+    .slice(0, 6);
 
   return (
     <section id="notes" className="py-14 sm:py-20 border-b border-neutral-200/80 dark:border-neutral-800/80">

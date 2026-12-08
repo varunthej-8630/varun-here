@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { FaLinkedinIn, FaGlobe } from "react-icons/fa6";
 import { TbMailFilled } from "react-icons/tb";
-import { metaData, ventures } from "app/lib/config";
+import { commercialWebsites, metaData, ventures } from "app/lib/config";
 import { getHomiesPageSchema } from "app/lib/schema";
 import { JsonLd } from "app/components/json-ld";
 
@@ -68,10 +68,13 @@ export default function HomiesPage() {
       <header className="space-y-6 border-b border-neutral-200/80 dark:border-neutral-800/80 pb-10">
         <div className="flex flex-wrap items-center gap-2">
           <span className="font-mono text-xs px-2.5 py-1 rounded bg-neutral-900 text-white dark:bg-neutral-100 dark:text-neutral-900 font-bold">
-            FOUNDER-LED STUDIO
+            TECH AGENCY · AI, IoT &amp; WEB
           </span>
           <span className="font-mono text-xs px-2.5 py-1 rounded bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200">
-            2025 – Present
+            Jan 2025 – Present
+          </span>
+          <span className="font-mono text-xs px-2.5 py-1 rounded bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
+            90+ Prototypes &amp; 6+ Commercial Websites (2026)
           </span>
         </div>
 
@@ -97,11 +100,11 @@ export default function HomiesPage() {
         </div>
 
         <p className="text-base sm:text-lg text-neutral-700 dark:text-neutral-300 leading-relaxed max-w-3xl pt-1">
-          Homies Digital Solutions PVT LTD (Homies Digital Solutions Pvt. Ltd.) is the technology company founded by{" "}
+          Homies Digital Solutions PVT LTD (Homies Digital Solutions Pvt. Ltd.) is the tech agency founded by{" "}
           <Link href="/" className="underline underline-offset-4 decoration-neutral-400 hover:text-neutral-950 dark:hover:text-white">
             Parimi Varun Thej (Varun Thej / Varunthej)
           </Link>{" "}
-          to focus on digital product development, engineering solutions, and helping builders turn technical ideas into working prototypes and products.
+          to turn ideas into market-ready products for students, founders, and businesses — delivering 90+ working prototypes and 6+ commercial websites in 2026 across AI, IoT, robotics, branding, and full-stack web.
         </p>
 
         {/* Studio quick contacts / links */}
@@ -114,6 +117,15 @@ export default function HomiesPage() {
           >
             <FaGlobe className="w-3.5 h-3.5" />
             <span>homiesstudio.com</span>
+          </a>
+          <a
+            href={ventures.homies.agencyPortal}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-neutral-300 dark:border-neutral-700 text-neutral-800 dark:text-neutral-200 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
+          >
+            <FaGlobe className="w-3.5 h-3.5" />
+            <span>h-om-iesstudio.vercel.app</span>
           </a>
           <a
             href={ventures.homies.linkedin}
@@ -148,10 +160,10 @@ export default function HomiesPage() {
         </h2>
         <div className="p-6 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-neutral-50/40 dark:bg-neutral-900/30 space-y-4 text-sm sm:text-base text-neutral-700 dark:text-neutral-300 leading-relaxed">
           <p>
-            Building products requires navigating multiple domains simultaneously: firmware, circuit design, computer vision, user interfaces, and cloud backends. Many students and early founders get stuck when their idea spans both physical hardware and modern software.
+            Building market-ready products requires scoping clearly, aligning budgets and timelines, and executing across firmware, computer vision, and full-stack web. Many students, founders, and businesses get stuck bridging technical complexity and shipping.
           </p>
           <p>
-            Homies Digital Solutions PVT LTD bridges that gap. It is a technical execution engine where we design, build, and debug working prototypes rapidly.
+            Homies Digital Solutions PVT LTD bridges that gap. In 2026 alone, the agency delivered 90+ working prototypes and 6+ commercial websites, with me leading scoping, proposals, client communication, and delivery alongside per-project contract contributors.
           </p>
 
           <div className="pt-3 border-t border-neutral-200 dark:border-neutral-800 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-mono">
@@ -203,10 +215,46 @@ export default function HomiesPage() {
         </div>
       </section>
 
+      {/* Selected Commercial Websites Delivered */}
+      <section className="space-y-6">
+        <div>
+          <span className="font-mono text-xs uppercase tracking-widest text-neutral-500 dark:text-neutral-400">
+            03 / DELIVERED WORK
+          </span>
+          <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-neutral-950 dark:text-white mt-1">
+            Selected Commercial Websites (2026)
+          </h2>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          {commercialWebsites.map((site) => (
+            <a
+              key={site.name}
+              href={site.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group p-5 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 hover:border-neutral-400 dark:hover:border-neutral-600 transition-colors flex flex-col justify-between gap-3"
+            >
+              <div>
+                <h3 className="font-mono text-xs font-bold uppercase tracking-wider text-neutral-950 dark:text-white group-hover:underline underline-offset-4">
+                  {site.name}
+                </h3>
+                <p className="text-xs text-neutral-600 dark:text-neutral-400 mt-1.5 leading-relaxed">
+                  {site.subtitle}
+                </p>
+              </div>
+              <span className="font-mono text-[11px] text-neutral-500 group-hover:text-neutral-950 dark:group-hover:text-white transition-colors">
+                Visit Live Site ↗
+              </span>
+            </a>
+          ))}
+        </div>
+      </section>
+
       {/* How We Collaborate */}
       <section className="space-y-4">
         <span className="font-mono text-xs uppercase tracking-widest text-neutral-500 dark:text-neutral-400">
-          03 / COLLABORATION
+          04 / COLLABORATION
         </span>
         <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-neutral-950 dark:text-white">
           Working Together

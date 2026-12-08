@@ -16,7 +16,7 @@ export function BuilderIntro() {
           <p>{personIdentity.biography[0]}</p>
           <p>{personIdentity.biography[1]}</p>
           <p className="text-sm text-neutral-500 dark:text-neutral-400">
-            With an engineering foundation in Electronics &amp; Communication Engineering from {personIdentity.alumniOf.name}, his work bridges embedded hardware, FPGA logic, IoT devices, and applied computer vision.
+            Graduated in Electronics &amp; Communication Engineering (2022–2026, CGPA 7.44) from {personIdentity.alumniOf.name}, bridging computer vision, IoT, FPGA/embedded systems, full-stack web, and business execution.
           </p>
         </div>
       </div>
@@ -35,7 +35,7 @@ export function BuilderIntro() {
               </span>
               <span className="font-mono text-[11px] text-emerald-600 dark:text-emerald-400 flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-                FLAGSHIP
+                RTIH INCUBATED
               </span>
             </div>
             <h3 className="text-xl font-bold tracking-tight text-neutral-950 dark:text-white group-hover:underline underline-offset-4 decoration-neutral-400">
@@ -87,7 +87,7 @@ export function BuilderIntro() {
           </div>
 
           <div className="mt-6 pt-4 border-t border-neutral-200/60 dark:border-neutral-800/60 flex items-center justify-between font-mono text-xs text-neutral-500 group-hover:text-neutral-950 dark:group-hover:text-white transition-colors">
-            <span>Explore Studio</span>
+            <span>Explore Agency</span>
             <span className="group-hover:translate-x-1 transition-transform">→</span>
           </div>
         </Link>

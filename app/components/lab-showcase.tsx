@@ -72,6 +72,16 @@ export function LabShowcase() {
               </div>
 
               <div className="flex items-center gap-3">
+                {project.demoUrl && (
+                  <a
+                    href={project.demoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-mono text-[11px] text-neutral-600 dark:text-neutral-400 hover:text-neutral-950 dark:hover:text-white transition-colors"
+                  >
+                    Live ↗
+                  </a>
+                )}
                 {project.githubUrl && (
                   <a
                     href={project.githubUrl}

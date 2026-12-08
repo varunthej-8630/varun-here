@@ -157,17 +157,29 @@ export default function ProjectsPage() {
                 ))}
               </div>
 
-              {project.githubUrl && (
-                <a
-                  href={project.githubUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-neutral-800 dark:text-neutral-200 hover:text-neutral-950 dark:hover:text-white transition-colors"
-                >
-                  <FaGithub className="w-3.5 h-3.5" />
-                  <span>GITHUB REPO →</span>
-                </a>
-              )}
+              <div className="flex items-center gap-4">
+                {project.demoUrl && (
+                  <a
+                    href={project.demoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 font-mono text-xs font-semibold text-neutral-800 dark:text-neutral-200 hover:text-neutral-950 dark:hover:text-white transition-colors"
+                  >
+                    <span>LIVE SITE ↗</span>
+                  </a>
+                )}
+                {project.githubUrl && (
+                  <a
+                    href={project.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-neutral-800 dark:text-neutral-200 hover:text-neutral-950 dark:hover:text-white transition-colors"
+                  >
+                    <FaGithub className="w-3.5 h-3.5" />
+                    <span>GITHUB REPO →</span>
+                  </a>
+                )}
+              </div>
             </div>
           </section>
         ))}

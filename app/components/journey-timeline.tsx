@@ -1,4 +1,4 @@
-import { journeyTimeline, achievements } from "app/lib/journey-data";
+import { journeyTimeline, achievements, educationInfo } from "app/lib/journey-data";
 
 export function JourneyTimeline() {
   return (
@@ -74,6 +74,39 @@ export function JourneyTimeline() {
             </div>
           </div>
         ))}
+      </div>
+
+      {/* Education */}
+      <div className="mt-14 pt-8 border-t border-neutral-200/80 dark:border-neutral-800/80">
+        <h4 className="font-mono text-xs uppercase tracking-widest text-neutral-500 dark:text-neutral-400 mb-4">
+          EDUCATION
+        </h4>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div className="p-3.5 rounded-lg border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/40 dark:bg-neutral-950/40">
+            <div className="flex items-center justify-between text-[10px] font-mono text-neutral-500 mb-1">
+              <span>{educationInfo.period}</span>
+              <span>CGPA: {educationInfo.cgpa}</span>
+            </div>
+            <p className="text-xs font-bold text-neutral-900 dark:text-neutral-100">
+              {educationInfo.degree}
+            </p>
+            <p className="text-[11px] text-neutral-600 dark:text-neutral-400 mt-1 leading-normal">
+              {educationInfo.institution}
+            </p>
+          </div>
+
+          <div className="p-3.5 rounded-lg border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/40 dark:bg-neutral-950/40">
+            <div className="flex items-center justify-between text-[10px] font-mono text-neutral-500 mb-1">
+              <span>{educationInfo.intermediate.period}</span>
+            </div>
+            <p className="text-xs font-bold text-neutral-900 dark:text-neutral-100">
+              {educationInfo.intermediate.degree}
+            </p>
+            <p className="text-[11px] text-neutral-600 dark:text-neutral-400 mt-1 leading-normal">
+              {educationInfo.intermediate.institution}
+            </p>
+          </div>
+        </div>
       </div>
 
       {/* Verified Signals & Achievements */}

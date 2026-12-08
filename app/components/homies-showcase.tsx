@@ -7,20 +7,20 @@ import { ventures } from "app/lib/config";
 export function HomiesShowcase() {
   const domains = [
     {
-      title: "AI & Vision Workflows",
-      desc: "Custom inference pipelines, object detection models, and data tooling.",
+      title: "AI, IoT & Robotics Builds",
+      desc: "Custom AI models, computer vision pipelines, embedded IoT prototypes, and robotics systems.",
     },
     {
-      title: "Embedded Hardware & IoT",
-      desc: "Microcontroller logic, sensor interfacing, and wireless telemetry prototypes.",
+      title: "Commercial Web & Branding",
+      desc: "High-converting commercial websites and brand systems built in Next.js/TypeScript (6+ delivered in 2026).",
     },
     {
-      title: "Web Platforms",
-      desc: "Fast, modern web interfaces and dashboards to control and visualize systems.",
+      title: "Scoping, Proposals & Delivery",
+      desc: "Leading scoping, proposals, client communication, and delivery alongside per-project contract contributors.",
     },
     {
-      title: "Rapid Prototyping",
-      desc: "Bridging mechanical, electrical, and software components into working demos.",
+      title: "90+ Working Prototypes (2026)",
+      desc: "Turning ideas into market-ready demos and deliverables for students, founders, and businesses.",
     },
   ];
 
@@ -29,7 +29,7 @@ export function HomiesShowcase() {
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
         <div>
           <span className="font-mono text-xs uppercase tracking-widest text-neutral-500 dark:text-neutral-400">
-            04 / THE STUDIO
+            04 / THE AGENCY
           </span>
           <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-neutral-950 dark:text-white mt-1">
             Homies Digital Solutions PVT LTD
@@ -67,7 +67,7 @@ export function HomiesShowcase() {
           </div>
 
           <div className="font-mono text-xs px-3 py-1.5 rounded border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 text-neutral-700 dark:text-neutral-300 whitespace-nowrap self-start md:self-auto">
-            Role: <span className="font-bold text-neutral-950 dark:text-white">Founder &amp; Technical Lead</span>
+            Role: <span className="font-bold text-neutral-950 dark:text-white">Founder &amp; Technical Lead · 90+ Prototypes &amp; 6+ Websites (2026)</span>
           </div>
         </div>
 

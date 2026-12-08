@@ -13,61 +13,73 @@ export interface TimelineItem {
 export const journeyTimeline: TimelineItem[] = [
   {
     year: "2026",
-    title: "CUSTOS Evolution & R&D Engineering",
-    subtitle: "Scaling technical intelligence & edge systems",
-    type: "venture",
-    period: "2026 – Present",
-    role: "Founder & Developer",
-    organization: "CUSTOS",
-    description:
-      "Continuing multi-stage development of CUSTOS (AI surveillance & digital perimeter intelligence), integrating advanced tracking heuristics, zone monitoring, and edge-friendly inference models.",
-    tags: ["AI", "Computer Vision", "Edge Systems", "CUSTOS"],
-  },
-  {
-    year: "2026",
-    title: "R&D IoT Engineer",
-    subtitle: "Raphus Solutions",
+    title: "Business Development Associate (Intern) — Innoknowvex",
+    subtitle: "EdTech · Client Relations & Target Execution",
     type: "experience",
-    period: "Jan 2026 – May 2026",
-    role: "R&D IoT Engineer",
-    organization: "Raphus Solutions",
+    period: "18 May – 31 Aug 2026",
+    role: "Business Development Associate (Intern)",
+    organization: "Innoknowvex",
     description:
-      "Engineered AI-powered Student Companion Bot, architecting conversational AI interfaces with embedded hardware controllers and establishing technical planning workflows.",
-    tags: ["IoT", "Conversational AI", "Embedded Hardware", "R&D"],
+      "Top performer of the internship and achieved the assigned target (Certificate of Internship awarded). Handled client communication and relationship management, and supported technical training and student-development initiatives.",
+    tags: ["Business Development", "Client Communication", "EdTech", "Top Performer"],
   },
   {
     year: "2026",
-    title: "Outreach Strategist & Content Creator",
-    subtitle: "HorizonTrax",
+    title: "Outreach Strategist & Content Creator — HorizonTrax",
+    subtitle: "AI EdTech Startup (Powered by Raphus Solutions)",
     type: "experience",
     period: "Jan 2026 – Mar 2026",
     role: "Outreach Strategist & Content Creator",
     organization: "HorizonTrax",
     description:
-      "Formulated outreach strategies for AI-first EdTech, authoring technical prompt engineering content and explaining AI fundamentals with clarity.",
-    tags: ["Prompt Engineering", "AI Education", "Outreach"],
+      "Led B2B outreach that secured college collaborations with 2 institutions to bring AI learning content to students. As Subject Matter Expert, created Instagram and YouTube reels (@learnai.horizontrax) on prompt engineering and practical AI tools.",
+    tags: ["B2B Outreach", "Prompt Engineering", "AI Education", "Content"],
   },
   {
-    year: "2025",
-    title: "Founding CUSTOS & Homies Digital Solutions PVT LTD",
-    subtitle: "From individual experiments to founder ventures",
+    year: "2025–26",
+    title: "R&D Engineer (Intern) — Raphus Solutions",
+    subtitle: "Hyderabad, Telangana",
+    type: "experience",
+    period: "Nov 2025 – Jul 2026",
+    role: "R&D Engineer (Intern)",
+    organization: "Raphus Solutions",
+    description:
+      "Worked on early R&D for an AI-powered Student Companion Bot, exploring how conversational AI and IoT can support student learning. Prototyped embedded hardware–software interfaces and contributed to technical planning.",
+    tags: ["IoT", "Conversational AI", "Embedded Hardware", "R&D"],
+  },
+  {
+    year: "2025–26",
+    title: "Founder & Developer — CUSTOS (AI Surveillance Startup)",
+    subtitle: "Incubated under RTIH (Research & Technology Innovation Hub)",
     type: "venture",
     period: "Jan 2025 – Present",
-    role: "Founder",
-    organization: "CUSTOS & Homies Digital Solutions PVT LTD",
+    role: "Founder & Developer",
+    organization: "CUSTOS",
     description:
-      "Launched CUSTOS as an AI-powered surveillance intelligence system and founded Homies Digital Solutions PVT LTD to partner with students and early teams turning technical ideas into working products.",
-    tags: ["CUSTOS", "Homies Digital Solutions PVT LTD", "Computer Vision", "Prototyping"],
+      "Conceived and built a 5-stage AI surveillance platform upgrading existing CCTV without replacing hardware. Completed Stage 1 (YOLO detection, tracking, risk scoring, custom zones, live dashboard via Cloudflare Tunnel) and building Stage 2; pitched at SAP and MSME programs and met NEC Corporation at T-Hub, Hyderabad.",
+    tags: ["CUSTOS", "Computer Vision", "Edge AI", "RTIH"],
   },
   {
-    year: "2024",
-    title: "FPGA, ESP32-CAM & Computer Vision",
-    subtitle: "Bridging digital logic, wireless video, and optical tracking",
-    type: "milestone",
-    period: "2024",
+    year: "2025–26",
+    title: "Founder & Technical Lead — Homies Digital Solutions PVT LTD",
+    subtitle: "Tech Agency: AI, IoT, Robotics & Full-Stack Products",
+    type: "venture",
+    period: "Jan 2025 – Present",
+    role: "Founder & Technical Lead",
+    organization: "Homies Digital Solutions Pvt. Ltd.",
     description:
-      "Deepened hardware and vision exploration: built FPGA Spartan-6 security system, optical AirMouse with MediaPipe, and FingerBeam spatial gesture recognition.",
-    tags: ["FPGA", "Verilog", "ESP32-CAM", "MediaPipe", "OpenCV"],
+      "Run a tech agency turning ideas into market-ready products for students, founders, and businesses. Delivered 90+ working prototypes and 6+ commercial websites in 2026, leading scoping, proposals, client communication, and delivery with per-project contract contributors.",
+    tags: ["Homies Digital Solutions", "90+ Prototypes", "Commercial Web", "Agency Ops"],
+  },
+  {
+    year: "2024–25",
+    title: "IEEE YESIST12, C-DAC ISC02, FPGA & Vision HCI",
+    subtitle: "Smart Security Surveillance, AirMouse, FingerBeam & Smart Helmet",
+    type: "milestone",
+    period: "Sep 2024 – 2025",
+    description:
+      "Built Spartan-6 FPGA + ESP32-CAM security system (Sep 2024 – Apr 2025), shortlisted for C-DAC Bangalore ISC02 idea presentation (Co-PI) and selected among 2,000+ entries for IEEE YESIST12 2026 Grand Finale. Packaged AirMouse & FingerBeam as Windows apps and built GPS/GSM Smart Helmet.",
+    tags: ["IEEE YESIST12", "C-DAC ISC02", "FPGA", "Verilog", "MediaPipe"],
   },
   {
     year: "2023",
@@ -76,8 +88,8 @@ export const journeyTimeline: TimelineItem[] = [
     type: "foundation",
     period: "2023",
     description:
-      "Started by building physical embedded projects: Smart Helmet rider safety system, Voice-Controlled Smart Wheelchair, and PIR-based Smart Street Lighting.",
-    tags: ["Arduino", "Embedded C", "Sensors", "GSM/GPS", "Hardware"],
+      "Started building physical embedded systems: Voice-Controlled Smart Wheelchair with ultrasonic obstacle avoidance and PIR-based Smart Street Lighting with GSM fault alerts.",
+    tags: ["Arduino", "Embedded C", "Sensors", "GSM", "Hardware"],
   },
 ];
 
@@ -89,53 +101,66 @@ export interface AchievementItem {
 
 export const achievements: AchievementItem[] = [
   {
-    title: "Founder of CUSTOS",
-    category: "Ventures",
-    detail: "AI-powered surveillance intelligence system bringing proactive understanding to existing camera infrastructure.",
+    title: "Finalist — IEEE YESIST12 2026 Grand Finale (Indonesia)",
+    category: "International Recognition",
+    detail:
+      "Innovation Challenge Track (UN SDG 11, Team 'Homies' / IC26P03311): selected among 2,000+ global submissions after KL University prelims (Apr 2026) to represent Vignan University & India at BSI Convention Centre, Jakarta (2–3 Oct 2026, Hybrid).",
   },
   {
-    title: "Founder of Homies Digital Solutions PVT LTD",
-    category: "Ventures",
-    detail: "Founder-led tech studio building prototypes, embedded hardware, and AI tools with early builders.",
-  },
-  {
-    title: "IEEE YESIST12 Stage",
-    category: "Recognition",
-    detail: "International stage journey showcasing embedded & AI technical innovation.",
-  },
-  {
-    title: "RTIH & C-DAC Initiatives",
+    title: "C-DAC Bangalore ISC02 Shortlisted Proposal (Co-PI)",
     category: "Technical R&D",
-    detail: "Participation and proposals in regional innovation ecosystems and high-performance computing technical programs.",
+    detail:
+      "Shortlisted for idea presentation (Dec 2025) with PI Dr. N V R Vikram G for 'Edge-AI Powered Human Activity Recognition (HAR) & Predictive Analytics System for Advanced Smart City Security' (YOLOv8-Pose + ST-GCN + Markov Engine).",
   },
   {
-    title: "3rd Prize — Engineering Day Project Competition",
+    title: "Startup Founder under RTIH & T-Hub Pitches",
+    category: "Ventures",
+    detail:
+      "CUSTOS incubated under RTIH (Research & Technology Innovation Hub); pitched at SAP and MSME programs and met NEC Corporation at T-Hub, Hyderabad.",
+  },
+  {
+    title: "90+ Prototypes & 6+ Commercial Websites (2026)",
+    category: "Homies Digital Solutions",
+    detail:
+      "Led client scoping, proposals, and delivery with contract contributors across AI, IoT, robotics builds, and full-stack commercial websites.",
+  },
+  {
+    title: "Top Performer — BDA Internship (Innoknowvex)",
+    category: "Industry Recognition",
+    detail:
+      "Achieved assigned sales & client-relations target (May–Aug 2026); awarded Certificate of Internship as top performer.",
+  },
+  {
+    title: "3rd Prize — Engineers' Day Project Competition (2×)",
     category: "Awards",
-    detail: "Awarded consecutively twice for embedded hardware and engineering innovations.",
+    detail:
+      "Awarded consecutively for two years for embedded hardware and IoT engineering innovations at university exhibitions.",
   },
   {
-    title: "Technical Expos & Live Demonstrations",
+    title: "Technical Expos, Demos & Industrial Visit",
     category: "Leadership",
-    detail: "Organized technical expos, mentoring peers and conducting live demonstrations of embedded IoT systems.",
+    detail:
+      "Organised university technical expos, embedded-systems live demonstrations, and an industrial visit for peers.",
   },
   {
-    title: "PET English Certification",
-    category: "Communication",
-    detail: "Council of Europe Level B1 English certification.",
-  },
-  {
-    title: "Carnatic Music Performance Awards",
-    category: "Personal Discipline",
-    detail: "Classical Carnatic vocal performance accolades reflecting deep discipline and dedication.",
+    title: "NPTEL Java · PET English (B1) · Carnatic Music",
+    category: "Certifications & Arts",
+    detail:
+      "NPTEL Certification in Programming in Java; Council of Europe Level B1 PET English; state-level Carnatic music awards (Rotary Club).",
   },
 ];
 
 export const educationInfo = {
-  degree: "B.Tech in Electronics & Communication Engineering",
-  institution: "Vignan's Foundation for Science, Technology and Research",
+  degree: "B.Tech, Electronics & Communication Engineering",
+  institution: "Vignan's Foundation for Science, Technology & Research, Guntur",
   period: "2022 – 2026",
-  location: "India",
-  cgpa: "7.3",
+  location: "Guntur, Andhra Pradesh, India",
+  cgpa: "7.44",
+  intermediate: {
+    degree: "Intermediate (MPC)",
+    institution: "Narayana Junior College",
+    period: "2020 – 2022",
+  },
   coursework: [
     "Digital Signal Processing",
     "Microprocessors & Microcontrollers",

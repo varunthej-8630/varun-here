@@ -19,11 +19,11 @@ export const personIdentity = {
     "Parimi Varun",
     "Varun Parimi",
   ],
-  professionalTitle: "Founder · Engineer · Builder",
-  schemaJobTitle: "Founder, Engineer, Builder",
+  professionalTitle: "AI & Computer Vision Engineer · Founder · IoT & Embedded Systems Engineer",
+  schemaJobTitle: "Founder, AI & Computer Vision Engineer, IoT & Embedded Systems Engineer",
   biography: [
-    "Parimi Varun Thej, also known as Varun Thej or Varunthej, is an Indian technology founder and independent builder working across artificial intelligence, computer vision, embedded systems, IoT and product development.",
-    "He is the founder of CUSTOS, an AI-powered security intelligence initiative, and Homies Digital Solutions Pvt. Ltd., a technology company focused on digital product development and engineering solutions.",
+    "Parimi Varun Thej, also known as Varun Thej or Varunthej, is an Indian Electronics & Communication Engineer (B.Tech, 2026), technology founder, and builder working across AI, computer vision, IoT, FPGA/embedded systems, and full-stack web products.",
+    "He is the Founder of CUSTOS, an RTIH-incubated AI surveillance startup that upgrades existing CCTV without replacing hardware, and Homies Digital Solutions Pvt. Ltd., a tech agency that delivered 90+ working prototypes and 6+ commercial websites in 2026. He is also an IEEE YESIST12 2026 Grand Finalist representing India.",
   ],
   portraitPath: "/profile.png",
   portraitUrl: `${PRIMARY_URL}/profile.png`,
@@ -42,23 +42,30 @@ export const personIdentity = {
     "Verilog",
     "Human-Computer Interaction",
     "Security Intelligence",
+    "Full-Stack Web Development",
+    "Business Development",
     "Product Development",
+  ],
+  awards: [
+    "Finalist, IEEE YESIST12 2026 Grand Finale (Innovation Challenge Track)",
+    "Top Performer, Business Development Associate Internship — Innoknowvex (2026)",
+    "3rd Prize, Engineers' Day Project Competition (Two Consecutive Years)",
   ],
 } as const;
 
 export const metaData = {
   baseUrl: PRIMARY_URL,
-  title: "Parimi Varun Thej (Varunthej) | Founder, Engineer & Builder",
+  title: "Parimi Varun Thej (Varunthej) | Founder, AI & Embedded Systems Engineer",
   name: personIdentity.fullName,
   role: personIdentity.professionalTitle,
   headline: "Building intelligent systems where AI meets the physical world.",
-  bio: "Parimi Varun Thej (Varun Thej / Varunthej) is an Indian technology founder and builder working across AI, computer vision, embedded systems, IoT and product development.",
+  bio: "Parimi Varun Thej (Varun Thej / Varunthej) is an Electronics & Communication Engineer, Founder of CUSTOS & Homies Digital Solutions Pvt. Ltd., and IEEE YESIST12 2026 Grand Finalist.",
   location: "India",
   email: "varunthejparimi.here@gmail.com",
   phone: "+91 93928 81913",
   ogImage: "/og",
   description:
-    "Official portfolio of Parimi Varun Thej, also known as Varunthej and Varun Thej. Explore his work in AI, computer vision, embedded systems, CUSTOS, and Homies Digital Solutions Pvt. Ltd.",
+    "Official portfolio of Parimi Varun Thej (Varunthej / Varun Thej) — AI & Computer Vision Engineer, Founder of CUSTOS (RTIH-incubated AI surveillance) and Homies Digital Solutions Pvt. Ltd. (90+ prototypes, 6+ commercial websites), and IEEE YESIST12 2026 Grand Finalist.",
   keywords: [
     "Parimi Varun Thej",
     "Varun Thej",
@@ -68,18 +75,15 @@ export const metaData = {
     "Parimi Varun",
     "Varun Parimi",
     "Founder",
-    "Engineer",
-    "Builder",
+    "AI & Computer Vision Engineer",
+    "IoT & Embedded Systems Engineer",
     "CUSTOS",
     "CUSTOS AI",
     "Homies Digital Solutions PVT LTD",
     "Homies Digital Solutions Pvt. Ltd.",
-    "Computer Vision",
+    "IEEE YESIST12 2026",
     "Edge AI",
-    "Embedded Systems",
-    "IoT",
     "FPGA",
-    "AI Surveillance",
   ],
 };
 
@@ -89,14 +93,35 @@ export const socialLinks = {
   email: "mailto:varunthejparimi.here@gmail.com",
 };
 
+export const commercialWebsites = [
+  {
+    name: "RODHE",
+    subtitle: "Handcrafted Luxury Sarees Brand & Storefront",
+    url: "https://www.rodhe.in/",
+    github: "https://github.com/varunthej-8630/rodhe",
+  },
+  {
+    name: "Juno The Bakery & Kitchen",
+    subtitle: "Café & Bakery Commercial Web Presence",
+    url: "https://juno-the-bakery.vercel.app",
+    github: "https://github.com/varunthej-8630/Juno-the-bakery",
+  },
+  {
+    name: "Mobile World Zürich Seebach",
+    subtitle: "Repair Services, Subscriptions & Shop Platform",
+    url: "https://mobile-world-gamma.vercel.app",
+    github: "https://github.com/varunthej-8630/Mobile-world",
+  },
+] as const;
+
 export const ventures = {
   custos: {
     name: "CUSTOS",
     role: "Founder & Developer",
-    status: "Active · Building",
+    status: "RTIH Incubated · Building Stage 2",
     tagline: "Security systems that don't just see — they understand.",
     description:
-      "An AI-powered surveillance and security intelligence system built to bring intelligence to existing camera infrastructure.",
+      "A 5-stage AI surveillance platform incubated under RTIH (Research & Technology Innovation Hub) that upgrades any existing CCTV setup without replacing hardware.",
     areas: [
       "Computer Vision",
       "Edge Intelligence",
@@ -107,23 +132,25 @@ export const ventures = {
     ],
     timeline: "Jan 2025 – Present",
     href: "/custos",
-    github: "https://github.com/varunthej-8630",
+    website: "https://custos-hub.vercel.app",
+    github: "https://github.com/varunthej-8630/CUSTOS---2.8-v-",
   },
   homies: {
     name: "Homies Digital Solutions PVT LTD",
     legalName: "Homies Digital Solutions Pvt. Ltd.",
     role: "Founder & Technical Lead",
-    status: "Active · Building",
-    tagline: "Building for others while building for myself.",
+    status: "90+ Prototypes & 6+ Websites (2026)",
+    tagline: "Turning ideas into market-ready products for students, founders, and businesses.",
     description:
-      "A founder-led technology company focused on digital product development, embedded prototypes, AI tools, and engineering solutions.",
-    areas: ["AI Systems", "Embedded Prototypes", "Web Platforms", "Technical R&D"],
-    timeline: "2025 – Present",
+      "A founder-led tech agency delivering custom AI, IoT, robotics builds, branding, and high-converting commercial websites — shipping 90+ working prototypes and 6+ commercial websites in 2026.",
+    areas: ["AI & Robotics", "IoT Prototypes", "Commercial Websites", "Branding & Delivery"],
+    timeline: "Jan 2025 – Present",
     href: "/homies",
     website: "https://www.homiesstudio.com",
+    agencyPortal: "https://h-om-iesstudio.vercel.app",
     linkedin: "https://www.linkedin.com/company/homies-studio",
     email: "mailto:info@homiesstudio.com",
     emailAddress: "info@homiesstudio.com",
-    github: "https://github.com/varunthej-8630",
+    github: "https://github.com/varunthej-8630/Homies-PRO-website",
   },
 };

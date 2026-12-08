@@ -14,7 +14,7 @@ export function Hero() {
         {/* Text Content */}
         <div className="space-y-4 max-w-2xl">
           <p className="font-mono text-xs uppercase tracking-widest text-neutral-500 dark:text-neutral-400">
-            PARIMI VARUN THEJ · FOUNDER · ENGINEER · BUILDER
+            PARIMI VARUN THEJ · AI &amp; CV ENGINEER · FOUNDER · IoT &amp; EMBEDDED
           </p>
 
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-neutral-950 dark:text-white leading-[1.12]">
@@ -22,7 +22,7 @@ export function Hero() {
           </h1>
 
           <p className="text-base sm:text-lg text-neutral-600 dark:text-neutral-300 leading-relaxed pt-2">
-            I&apos;m <strong className="font-semibold text-neutral-900 dark:text-white">Parimi Varun Thej</strong> (also known as <strong className="font-semibold text-neutral-900 dark:text-white">Varun Thej</strong> or <strong className="font-semibold text-neutral-900 dark:text-white">Varunthej</strong>) — an Indian technology founder and independent builder working across AI, computer vision, embedded systems, IoT and product development.
+            I&apos;m <strong className="font-semibold text-neutral-900 dark:text-white">Parimi Varun Thej</strong> (also known as <strong className="font-semibold text-neutral-900 dark:text-white">Varun Thej</strong> or <strong className="font-semibold text-neutral-900 dark:text-white">Varunthej</strong>) — an Electronics &amp; Communication Engineer (B.Tech, 2026) building <strong className="font-semibold text-neutral-900 dark:text-white">CUSTOS</strong>, leading <strong className="font-semibold text-neutral-900 dark:text-white">Homies Digital Solutions Pvt. Ltd.</strong> (90+ prototypes &amp; 6+ commercial websites in 2026), and an <strong className="font-semibold text-neutral-900 dark:text-white">IEEE YESIST12 2026 Grand Finalist</strong>.
           </p>
 
           {/* Action Buttons & Socials */}

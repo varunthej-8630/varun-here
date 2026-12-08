@@ -48,9 +48,9 @@ export function HomiesShowcase() {
       </div>
 
       <div className="p-6 sm:p-8 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-neutral-50/70 dark:bg-neutral-900/50 space-y-6">
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
-          <div className="flex items-start sm:items-center gap-4">
-            <div className="shrink-0 h-14 sm:h-16 px-3 py-2 rounded-xl overflow-hidden border border-neutral-200 dark:border-neutral-700 bg-white flex items-center justify-center shadow-sm">
+        <div className="flex flex-col gap-5">
+          <div className="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-5">
+            <div className="shrink-0 w-fit h-14 sm:h-16 px-3 py-2 rounded-xl overflow-hidden border border-neutral-200 dark:border-neutral-700 bg-white flex items-center justify-center shadow-sm">
               <Image
                 src="/homies-logo.png"
                 alt="Homies Digital Solutions PVT LTD Logo"
@@ -59,15 +59,20 @@ export function HomiesShowcase() {
                 className="h-full w-auto object-contain"
               />
             </div>
-            <div>
-              <p className="text-base text-neutral-700 dark:text-neutral-200 leading-relaxed max-w-xl">
+            <div className="min-w-0 flex-1">
+              <p className="text-base text-neutral-700 dark:text-neutral-200 leading-relaxed">
                 {ventures.homies.description}
               </p>
             </div>
           </div>
 
-          <div className="font-mono text-xs px-3 py-1.5 rounded border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 text-neutral-700 dark:text-neutral-300 whitespace-nowrap self-start md:self-auto">
-            Role: <span className="font-bold text-neutral-950 dark:text-white">Founder &amp; Technical Lead · 90+ Prototypes &amp; 6+ Websites (2026)</span>
+          <div className="flex flex-wrap items-center gap-2.5">
+            <div className="font-mono text-xs px-3 py-1.5 rounded border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 text-neutral-700 dark:text-neutral-300">
+              Role: <span className="font-bold text-neutral-950 dark:text-white">Founder &amp; Technical Lead</span>
+            </div>
+            <div className="font-mono text-xs px-3 py-1.5 rounded border border-emerald-500/20 bg-emerald-500/10 text-emerald-700 dark:text-emerald-400">
+              90+ Prototypes &amp; 6+ Commercial Websites (2026)
+            </div>
           </div>
         </div>
 
